@@ -1,0 +1,64 @@
+BOSQUE SONORO — TP1 DE SONIDO
+
+Estado: escena creada y guardada; revisión visual y prueba en Play pendientes.
+Unity: 6000.3.11f1 (Unity 6.3 LTS), Universal Render Pipeline.
+Escena: Assets/TP1/Scenes/BosqueSonoro.unity
+
+CONTENIDO
+Terreno de 180 x 180 metros con relieve, valle y cauce; sendero de grava;
+pasto con geometría y viento; bosque de pinos y coihues; helechos, troncos,
+rocas y orillas; río con vado; cueva con túnel y balizas; señalética y HUD.
+Seis modelos generados en Meshy con texturas 2K y mapas PBR (90 créditos).
+La distribución es determinista. El código generador está en
+Assets/TP1/Editor/ForestSceneBuilder.cs (menú TP1/Construir bosque sonoro).
+Ese comando reconstruye la escena: no usar sobre cambios manuales sin guardar
+una copia primero.
+
+CONTROLES PREPARADOS
+WASD: caminar. Mouse: mirar. Shift: correr.
+H: alternar vida normal/herida (100/10). F: linterna.
+R: regresar al punto inicial. Escape: liberar cursor/pausar movimiento.
+Pendiente verificar estos controles en Play, colisiones y cámara.
+
+WWISE
+Fuente: F:\Sonido\TP1-Sonido\TP1.wproj
+Versión del proyecto: 2024.1.17.9170.
+Se creó TP1_Unity en Wwise y se generó el banco con los 14 eventos.
+Init.bnk y TP1_Unity.bnk están en Assets/StreamingAssets/Wwise/Windows.
+El banco TP1_Unity mide 87.494.599 bytes.
+El banco nuevo puede quedar pendiente de guardar en el editor Wwise abierto.
+
+La integración Wwise Unity NO está instalada todavía. No hay audio operativo
+en Unity por el solo hecho de copiar los bancos. Hace falta instalar la
+integración 2024.1.17 desde Audiokinetic Launcher, configurar inicialización,
+listener, registro del jugador y carga de Init/TP1_Unity, y probar reproducción.
+ForestExplorer tiene las llamadas por reflexión preparadas; deben verificarse
+contra las firmas de la integración instalada. El HUD informa cuando falta.
+
+MAPEO
+DistanceToRiver: 0–100, distancia aproximada a la orilla del cauce.
+Health: 0–100, inicio 100; H alterna 100/10. Gemidos: 0 < Health < 15.
+Cansancio_Jugador: 0–100, inicio explícito 0; aumenta al correr y baja al descansar.
+Footstep_Type: Grass fuera del sendero, Gravel en sendero/cueva, Water en vado.
+Recinto: Exterior/Cueva al entrar o salir del túnel.
+Play_Footsteps se dispara al empezar a moverse y Stop_Footsteps al detenerse.
+El proyecto Wwise administra la cadencia continua, no se dispara por pisada.
+
+DIRECCIÓN VISUAL
+Bosque patagónico húmedo con vegetación natural estilizada.
+Oliva #3B542D, hierba #9FA95D, granito #626A64, madera #493B2C,
+agua #173F40, atmósfera #A1B6B1, acento de señalética #C2A56C.
+Sol de tarde cálido, ambiente frío y niebla distante; tonemapping ACES.
+
+VERIFICACIÓN REALIZADA
+Proyecto creado por Unity CLI; generación de escena ejecutada en el editor;
+guardado de BosqueSonoro.unity; cero errores actuales de compilación tras
+corregir una llamada de cámara URP. Banco Wwise generado y archivos comprobados.
+La primera captura agotó 30 segundos y la segunda 90; las operaciones del editor
+también dejaron de responder. Editor.log informa timeouts de hubIPCService.
+El control visual de Audiokinetic Launcher también falló.
+NO se verificó todavía el aspecto, rendimiento, Play mode ni un build de Windows.
+
+SIGUIENTE PASO
+Recuperar el escritorio/editor, inspeccionar la escena desde bosque, río y cueva,
+corregir cualquier problema visual, integrar Wwise y validar audio/controles.

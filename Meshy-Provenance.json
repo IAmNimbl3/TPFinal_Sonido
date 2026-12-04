@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Pino",
+    "prompt": "A single tall Patagonian cypress tree, mature slender reddish brown trunk, irregular tiered branches and dense dark green needle foliage, natural asymmetrical silhouette, realistic stylized premium game environment, southern temperate forest, isolated tree only, no ground base, no pot, no background",
+    "model": "meshy-t2",
+    "targetPolycount": 7000,
+    "previewTask": "01a241f5-ae13-72ed-87aa-9f13e32861f6",
+    "textureTask": "01a241f6-d44c-75be-838a-1ab1fef26121",
+    "credits": 15
+  },
+  {
+    "name": "Coihue",
+    "prompt": "A single mature southern beech coihue tree, broad spreading crown of dense small olive green leaves, strong gray brown textured trunk, graceful asymmetrical branches, realistic stylized premium forest environment game asset, isolated full tree, no ground base, no pot",
+    "model": "meshy-t2",
+    "targetPolycount": 9000,
+    "previewTask": "01a241f5-b6d7-7715-9ca3-2f15a487d384",
+    "textureTask": "01a241f6-dc87-759e-b78d-cd167a7dbda7",
+    "credits": 15
+  },
+  {
+    "name": "RocaMusgo",
+    "prompt": "A single large irregular weathered granite boulder, broad low angular profile, fractured slate gray rock planes, soft moss patches across top and crevices, Patagonian temperate forest river bank, realistic stylized premium game environment asset, isolated rock no ground base",
+    "model": "meshy-t2",
+    "targetPolycount": 4500,
+    "previewTask": "01a241f5-c3d8-7728-946e-613ea0f78b11",
+    "textureTask": "01a241f6-e455-731f-8483-3ab4b973478d",
+    "credits": 15
+  },
+  {
+    "name": "Helecho",
+    "prompt": "A lush clump of woodland fern, eight arching fronds with individually readable pinnate leaves radiating from a tight central base, fresh deep olive emerald green foliage, realistic stylized Patagonian rainforest game asset, no pot, no soil base, isolated plant",
+    "model": "meshy-t2",
+    "targetPolycount": 4000,
+    "previewTask": "01a241f5-cc72-77af-9b27-b5e1f3082de8",
+    "textureTask": "01a241f6-ecba-7321-b64a-394faa5295ce",
+    "credits": 15
+  },
+  {
+    "name": "TroncoCaido",
+    "prompt": "One fallen weathered dead tree log lying horizontally, long rough dark brown bark covered cylinder, broken jagged ends showing pale wood rings, small green moss patches, two short broken branch stubs, realistic stylized premium forest game asset, isolated no ground base",
+    "model": "meshy-t2",
+    "targetPolycount": 5000,
+    "previewTask": "01a241f5-db80-756b-ba21-2632d7e6a8b5",
+    "textureTask": "01a241f6-f4a8-7329-a78e-7791636d3fe2",
+    "credits": 15
+  },
+  {
+    "name": "EntradaCueva",
+    "prompt": "A monumental natural gray granite cave entrance arch, two thick irregular rock pillars supporting a jagged rocky arch lintel, large fully open walkable hole through the middle, black empty opening with NO back wall, moss patches on exterior upper stone, realistic stylized Patagonian forest, standalone game environment modular portal, no ground base, no terrain",
+    "model": "meshy-t2",
+    "targetPolycount": 12000,
+    "previewTask": "01a241f5-e42f-7205-8340-833712e013b2",
+    "textureTask": "01a241f7-005d-7404-b058-f33078ee7b37",
+    "credits": 15
+  }
+]

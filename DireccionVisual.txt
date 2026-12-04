@@ -1,0 +1,15 @@
+BOSQUE SONORO — DIRECCIÓN VISUAL
+Estilo: bosque de ruinas de realismo estilizado, con masas vegetales diferenciadas y camino despejado.
+Paleta: musgo #485C36, tierra #60503A, piedra #79796C, sombra #738679, luz #FFE2AC, niebla #A4B5AE; acento ámbar del abedul.
+Iluminación: sol lateral de tarde, contraste de vegetación cálida con cedros fríos, niebla para separar planos.
+Materiales: suelo procedural, piedra procedural y árboles Meshy PBR, conservando sendero y ruinas texturados.
+Evaluación de las tres capturas:
+Paleta: 4/5 — familia verde/ocre, acento otoñal localizado.
+Uniformidad: 3/5 — conjunto estilizado consistente; hojas todavía angulosas.
+Profundidad de luz: 4/5 — sombras de árboles, separación por niebla y luz lateral.
+Siluetas del entorno: 4/5 — cuatro copas/troncos distintos y vista abierta hacia el arco.
+UI: 3/5 — paneles coherentes, funcionales, sin rediseño en esta revisión.
+Respuesta visible: 3/5 — HUD de superficie, distancia y recinto; conserva el alcance de demo de audio.
+La segunda pasada redujo columnas, corrigió los pases de shaders para URP Deferred y ajustó el detalle del suelo.
+Referencias de trabajo: skill craft-game-floors, art-direction.md, scene-lighting.md y visual-scorecard.md. Validación con el editor instalado Unity 6000.3.11f1.
+Alcance: mejora de entorno y audio; no se declara calidad AA certificada ni juego completo terminado.

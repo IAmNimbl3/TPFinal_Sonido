@@ -9,3 +9,37 @@ Assets/Captures/
 *.sln
 *.slnx
 .vs/
+
+# Unity caches, builds and local editor state
+/[Bb]uild/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/.idea/
+/.vscode/
+/.utmp/
+*.user
+*.userprefs
+*.pidb
+*.suo
+*.opendb
+*.VC.db
+sysinfo.txt
+crashlytics-build.properties
+
+# Local captures and restore points (not game dependencies)
+/Respaldos/
+/Verificacion/
+/Vista-*.png
+/Coplay-Verification.json
+/Verificacion-*.txt
+/Assets/TP1/Scenes/BosqueSonoro_Antes*.unity
+/Assets/TP1/Scenes/BosqueSonoro_Antes*.unity.meta
+/Assets/Captures.meta
+
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# Keep Assets (including .meta), Packages and ProjectSettings tracked.
+# Wwise runtime libraries and StreamingAssets soundbanks are required.

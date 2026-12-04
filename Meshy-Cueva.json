@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Estalagmitas",
+    "prompt": "A natural compact cluster of five limestone stalagmites, irregular tapered rounded spires at different heights, layered mineral erosion, broad low rock base, realistic cave formation, muted gray beige wet limestone, premium stylized realism adventure game environment prop, no crystals, isolated.",
+    "task_id": "01a24267-1024-7174-b7ee-658b1be0dba0",
+    "status": "PENDING",
+    "message": "3D generation task created successfully. Task ID: 01a24267-1024-7174-b7ee-658b1be0dba0",
+    "estimated_time": "2-3 minutes",
+    "refine": "01a24268-a1b0-7408-a4e2-2c31311c221b"
+  },
+  {
+    "name": "Calcita",
+    "prompt": "Natural pale blue white calcite crystal cluster emerging from a rough dark cave rock base, translucent looking mineral faces, several irregular hexagonal points with varied sizes, subtle restrained teal tones, realistic mineral formation for premium stylized adventure game, no neon, no magic particles, isolated.",
+    "task_id": "01a24267-18af-74aa-b232-cd260e0a189c",
+    "status": "PENDING",
+    "message": "3D generation task created successfully. Task ID: 01a24267-18af-74aa-b232-cd260e0a189c",
+    "estimated_time": "2-3 minutes",
+    "refine": "01a24268-ac5c-7524-a68d-740109321971"
+  },
+  {
+    "name": "FarolCueva",
+    "prompt": "An old standing miners lantern with dark weathered bronze metal frame, protective wire cage, warm amber glass chamber and a curved handle, sturdy low base, refined stylized realism game environment prop, isolated single lantern, no ground no text.",
+    "task_id": "01a24267-2026-74e8-912d-301873dc5328",
+    "status": "PENDING",
+    "message": "3D generation task created successfully. Task ID: 01a24267-2026-74e8-912d-301873dc5328",
+    "estimated_time": "2-3 minutes",
+    "refine": "01a24268-b3e8-739b-b3f3-83fdb22ab29e"
+  }
+]

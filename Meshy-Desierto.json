@@ -1,0 +1,150 @@
+{
+  "consumedCredits": 240,
+  "model": "meshy-t2",
+  "assets": [
+    {
+      "name": "MesaArenisca",
+      "prompt": "Cohesive realistic stylized adventure game environment asset, weathered warm ochre sandstone desert, sculptural natural silhouette, high quality PBR, no scene base, no lettering. Massive broad layered sandstone mesa cliff section with vertical eroded buttresses and flat broken top, stratified sediment, asymmetrical, useful modular canyon wall.",
+      "poly": 15000,
+      "preview": "01a24273-ed80-761e-a670-bba4842bbc11",
+      "refine": "01a24274-f673-71ca-8a4a-7467051fe1f4",
+      "geometryCredits": 5,
+      "textureCredits": 10
+    },
+    {
+      "name": "ArcoDesierto",
+      "prompt": "Cohesive realistic stylized adventure game environment asset, weathered warm ochre sandstone desert, sculptural natural silhouette, high quality PBR, no scene base, no lettering. Monumental natural sandstone arch, a large clear open passage underneath, two solid irregular footings and narrow curved top, wind eroded strata.",
+      "poly": 15000,
+      "preview": "01a24273-f5b6-75d0-a3c2-1e89e75a3401",
+      "refine": "01a24274-fef9-73c1-a467-f33787cc0076",
+      "geometryCredits": 5,
+      "textureCredits": 10
+    },
+    {
+      "name": "AgujaDesierto",
+      "prompt": "Cohesive realistic stylized adventure game environment asset, weathered warm ochre sandstone desert, sculptural natural silhouette, high quality PBR, no scene base, no lettering. Tall narrow eroded sandstone hoodoo rock spire with distinct stacked strata and overhanging rounded cap, asymmetric silhouette.",
+      "poly": 12000,
+      "preview": "01a24273-fec0-70a2-b488-e01b79d5f98b",
+      "refine": "01a24275-088c-76de-b414-cf6c078e2960",
+      "geometryCredits": 5,
+      "textureCredits": 10
+    },
+    {
+      "name": "RocasDesierto",
+      "prompt": "Cohesive realistic stylized adventure game environment asset, weathered warm ochre sandstone desert, sculptural natural silhouette, high quality PBR, no scene base, no lettering. Compact cluster of three rounded fractured sandstone boulders with fine horizontal strata, irregular different heights.",
+      "poly": 10000,
+      "preview": "01a24274-0a7d-74e6-9c4c-80fb69a98e33",
+      "refine": "01a24275-10e3-772d-92a1-76b2bbcbc544",
+      "geometryCredits": 5,
+      "textureCredits": 10
+    },
+    {
+      "name": "LajaDesierto",
+      "prompt": "Cohesive realistic stylized adventure game environment asset, weathered warm ochre sandstone desert, sculptural natural silhouette, high quality PBR, no scene base, no lettering. Low wide flat sandstone bedrock shelf, shallow cracked stone slabs, a wide nearly level walkable upper surface, thin edges, ground detail asset.",
+      "poly": 10000,
+      "preview": "01a24274-11fd-77dc-94e0-7facd8518d7e",
+      "refine": "01a24275-18ed-72e1-9867-cbf78357ab34",
+      "geometryCredits": 5,
+      "textureCredits": 10
+    },
+    {
+      "name": "DunaDesierto",
+      "prompt": "Cohesive realistic stylized adventure game environment asset, weathered warm ochre sandstone desert, sculptural natural silhouette, high quality PBR, no scene base, no lettering. A low broad flowing crescent sand drift with gently sloping walkable surfaces, fine wind ripples, irregular thin natural edges, no rectangular base.",
+      "poly": 12000,
+      "preview": "01a24274-1c13-765d-84fa-3d018cba3cb6",
+      "refine": "01a24275-222d-703d-b0fa-333a0b6c8412",
+      "geometryCredits": 5,
+      "textureCredits": 10
+    },
+    {
+      "name": "CactusCandelabro",
+      "prompt": "Cohesive realistic stylized adventure game environment asset, weathered warm ochre sandstone desert, sculptural natural silhouette, high quality PBR, no scene base, no lettering. A mature saguaro cactus with three different height upright arms, deep green ribbed skin with subtle thorns and aged cork at base, no pot, no base.",
+      "poly": 10000,
+      "preview": "01a24274-23c5-75fb-9dbf-181e17ac2a56",
+      "refine": "01a24275-355a-75e4-8038-2e6de748e554",
+      "geometryCredits": 5,
+      "textureCredits": 10
+    },
+    {
+      "name": "CactusRedondo",
+      "prompt": "Cohesive realistic stylized adventure game environment asset, weathered warm ochre sandstone desert, sculptural natural silhouette, high quality PBR, no scene base, no lettering. Cluster of three barrel cacti with finely ribbed olive green flesh, amber spines and tiny desaturated orange flowers, no base, no pot.",
+      "poly": 8000,
+      "preview": "01a24274-2d55-7560-aa60-4b065eabfe50",
+      "refine": "01a24275-2c7d-740d-8f08-774abac1343c",
+      "geometryCredits": 5,
+      "textureCredits": 10
+    },
+    {
+      "name": "AgaveDesierto",
+      "prompt": "Cohesive realistic stylized adventure game environment asset, weathered warm ochre sandstone desert, sculptural natural silhouette, high quality PBR, no scene base, no lettering. Single silver blue desert agave rosette, thick curved tapered leaves, organic irregular radial arrangement, dry ochre lower leaves, no base or pot.",
+      "poly": 8000,
+      "preview": "01a24274-3618-75d4-bdba-c7e157c5d9dd",
+      "refine": "01a24275-41a6-708a-ba00-42b52c6dd068",
+      "geometryCredits": 5,
+      "textureCredits": 10
+    },
+    {
+      "name": "MatorralDesierto",
+      "prompt": "Cohesive realistic stylized adventure game environment asset, weathered warm ochre sandstone desert, sculptural natural silhouette, high quality PBR, no scene base, no lettering. Low sparse desert sage shrub, thin woody branching stems and small dusty sage green leaves, airy irregular form, no pot or base.",
+      "poly": 8000,
+      "preview": "01a24274-3d92-72fc-adbc-9a07a471ea17",
+      "refine": "01a24275-48f1-738c-b652-84cd609ab2ef",
+      "geometryCredits": 5,
+      "textureCredits": 10
+    },
+    {
+      "name": "ArbolDesierto",
+      "prompt": "Cohesive realistic stylized adventure game environment asset, weathered warm ochre sandstone desert, sculptural natural silhouette, high quality PBR, no scene base, no lettering. A wind twisted desert acacia tree with broad sparse umbrella canopy of tiny muted olive leaves, contorted dark trunk, exposed gnarled roots, no base.",
+      "poly": 15000,
+      "preview": "01a24274-4789-77fd-bf6d-d11c189d9746",
+      "refine": "01a24276-506e-75b4-bf16-d903df72f392",
+      "geometryCredits": 5,
+      "textureCredits": 10
+    },
+    {
+      "name": "TroncoDesierto",
+      "prompt": "Cohesive realistic stylized adventure game environment asset, weathered warm ochre sandstone desert, sculptural natural silhouette, high quality PBR, no scene base, no lettering. Sun bleached twisted dead desert tree trunk fallen horizontally, weathered splintered wood with two crooked bare branches, no base.",
+      "poly": 10000,
+      "preview": "01a24274-5105-7663-8ea4-441a9994dcb9",
+      "refine": "01a24276-595e-71e0-bf5a-d28906294ff7",
+      "geometryCredits": 5,
+      "textureCredits": 10
+    },
+    {
+      "name": "PortalDesierto",
+      "prompt": "Cohesive realistic stylized adventure game environment asset, weathered warm ochre sandstone desert, sculptural natural silhouette, high quality PBR, no scene base, no lettering. Ruined ancient sandstone gateway with two heavy square carved piers and broken horizontal lintel, large clear doorway, subtle geometric border, eroded desert archaeology.",
+      "poly": 15000,
+      "preview": "01a24274-5be9-769f-ade3-81a68efeba85",
+      "refine": "01a24275-7f52-76e7-b837-b17dff495a0d",
+      "geometryCredits": 5,
+      "textureCredits": 10
+    },
+    {
+      "name": "MuroDesierto",
+      "prompt": "Cohesive realistic stylized adventure game environment asset, weathered warm ochre sandstone desert, sculptural natural silhouette, high quality PBR, no scene base, no lettering. Ruined low sandstone masonry wall with stepped broken top, large unequal hand cut blocks, shallow alcove and carved geometric edge, no floor base.",
+      "poly": 12000,
+      "preview": "01a24274-6452-73e8-979c-8208214d37af",
+      "refine": "01a24276-63af-77b4-b553-9bcca6af42b2",
+      "geometryCredits": 5,
+      "textureCredits": 10
+    },
+    {
+      "name": "AnforasDesierto",
+      "prompt": "Cohesive realistic stylized adventure game environment asset, weathered warm ochre sandstone desert, sculptural natural silhouette, high quality PBR, no scene base, no lettering. Three antique terracotta water storage jars in a cluster, one cracked open, muted clay orange and faded turquoise glaze accents, no base or labels.",
+      "poly": 9000,
+      "preview": "01a24274-6ba4-7616-8d59-15c8c61d8879",
+      "refine": "01a24276-6d17-7730-8b2a-5433487765b0",
+      "geometryCredits": 5,
+      "textureCredits": 10
+    },
+    {
+      "name": "CarretaDesierto",
+      "prompt": "Cohesive realistic stylized adventure game environment asset, weathered warm ochre sandstone desert, sculptural natural silhouette, high quality PBR, no scene base, no lettering. Abandoned small wooden desert caravan cart, two spoked wheels, weathered wood, rolled faded terracotta canvas cloth and rope, no animals, no ground base.",
+      "poly": 15000,
+      "preview": "01a24274-7589-7721-99a1-e15f25008b8b",
+      "refine": "01a24275-774a-77b0-967d-ee2b1b7ba7dc",
+      "geometryCredits": 5,
+      "textureCredits": 10
+    }
+  ]
+}

@@ -1,0 +1,1876 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "154",
+  "RootPaths": {
+   "ProjectRoot": "../..",
+   "SourceFilesRoot": "../../.cache",
+   "SoundBanksRoot": ".",
+   "ExternalSourcesInputFile": "",
+   "ExternalSourcesOutputRoot": "."
+  },
+  "DialogueEvents": [],
+  "SoundBanks": [
+   {
+    "Id": "1355168291",
+    "Type": "User",
+    "Language": "SFX",
+    "Hash": "{145B54D8-94A2-56E1-EAA8-971D9A5F3FE8}",
+    "ShortName": "Init",
+    "Path": "Init.bnk",
+    "Plugins": {
+     "Custom": [
+      {
+       "Id": "823141406",
+       "Name": "FX_RoomVerb_Cueva (Custom)",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      }
+     ],
+     "ShareSets": [
+      {
+       "Id": "3658892639",
+       "Name": "FX_RoomVerb_Cueva",
+       "LibName": "Wwise RoomVerb",
+       "LibId": "7733251"
+      }
+     ],
+     "AudioDevices": [
+      {
+       "Id": "2317455096",
+       "Name": "No_Output",
+       "LibName": "No Output",
+       "LibId": "11862023"
+      },
+      {
+       "Id": "3859886410",
+       "Name": "System",
+       "LibName": "System",
+       "LibId": "11403271"
+      }
+     ]
+    },
+    "Busses": [
+     {
+      "Id": "3803692087",
+      "Name": "Master Audio Bus"
+     }
+    ],
+    "AuxBusses": [
+     {
+      "Id": "399364303",
+      "Name": "Aux_Reverb_PasosCueva",
+      "PluginRefs": {
+       "Custom": [
+        {
+         "Id": "823141406"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "2867456295",
+      "Name": "Aux_Reverb_Cueva",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "3658892639"
+        }
+       ]
+      }
+     }
+    ],
+    "GameParameters": [
+     {
+      "Id": "822163944",
+      "Name": "SS_Air_RPM"
+     },
+     {
+      "Id": "1029930033",
+      "Name": "SS_Air_Fury"
+     },
+     {
+      "Id": "1351367891",
+      "Name": "SS_Air_Fear"
+     },
+     {
+      "Id": "2648548617",
+      "Name": "SS_Air_Month"
+     },
+     {
+      "Id": "3002758120",
+      "Name": "SS_Air_Freefall"
+     },
+     {
+      "Id": "3074696722",
+      "Name": "SS_Air_Size"
+     },
+     {
+      "Id": "3124931783",
+      "Name": "Cansancio_Jugador"
+     },
+     {
+      "Id": "3203397129",
+      "Name": "SS_Air_TimeOfDay"
+     },
+     {
+      "Id": "3677180323",
+      "Name": "Health"
+     },
+     {
+      "Id": "3715662592",
+      "Name": "SS_Air_Storm"
+     },
+     {
+      "Id": "3727917063",
+      "Name": "DistanceToRiver"
+     },
+     {
+      "Id": "3847924954",
+      "Name": "SS_Air_Presence"
+     },
+     {
+      "Id": "4160247818",
+      "Name": "SS_Air_Turbulence"
+     }
+    ],
+    "StateGroups": [
+     {
+      "Id": "243029935",
+      "Name": "Recinto",
+      "States": [
+       {
+        "Id": "748895195",
+        "Name": "None"
+       },
+       {
+        "Id": "2213992659",
+        "Name": "Exterior"
+       },
+       {
+        "Id": "2274601469",
+        "Name": "Cueva"
+       }
+      ]
+     }
+    ],
+    "SwitchGroups": [
+     {
+      "Id": "2615620554",
+      "Name": "Footstep_Type",
+      "Switches": [
+       {
+        "Id": "2185786256",
+        "Name": "Gravel"
+       },
+       {
+        "Id": "2305815328",
+        "Name": "Boots"
+       },
+       {
+        "Id": "2654748154",
+        "Name": "Water"
+       },
+       {
+        "Id": "4248645337",
+        "Name": "Grass"
+       }
+      ]
+     }
+    ],
+    "AcousticTextures": [
+     {
+      "Id": "504532776",
+      "Name": "Brick",
+      "Color": "8",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "12"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "18"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "23"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "35"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "513139656",
+      "Name": "Mountain",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "0"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "0"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "0"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "0"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "841620460",
+      "Name": "Concrete",
+      "Color": "27",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "6"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "6"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "6"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "14"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "1755085759",
+      "Name": "Wood_Deep",
+      "Color": "9",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "1"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "8"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "20"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "35"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "1873957695",
+      "Name": "Anechoic",
+      "Color": "13",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "100"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "100"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "100"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "100"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "1970351858",
+      "Name": "Fabric",
+      "Color": "4",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "3"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "13"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "48"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "72"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "2058049674",
+      "Name": "Wood",
+      "Color": "7",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "32"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "25"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "20"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "35"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "2412606308",
+      "Name": "Carpet",
+      "Color": "17",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "46"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "45"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "76"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "100"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "2637588553",
+      "Name": "Tile",
+      "Color": "16",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "67"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "41"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "12"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "0"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "2928161104",
+      "Name": "Curtains",
+      "Color": "3",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "7"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "60"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "0"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "84"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "3195498748",
+      "Name": "Cork_Tiles",
+      "Color": "19",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "14"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "30"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "73"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "100"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "3670307564",
+      "Name": "Drywall",
+      "Color": "15",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "2"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "2"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "2"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "2"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "4168643977",
+      "Name": "Acoustic_Banner",
+      "Color": "10",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "37"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "100"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "100"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "100"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     },
+     {
+      "Id": "4262522749",
+      "Name": "Wood_Bright",
+      "Color": "20",
+      "Properties": [
+       {
+        "Name": "AbsorptionLow",
+        "Type": "Real32",
+        "Value": "32"
+       },
+       {
+        "Name": "AbsorptionMidLow",
+        "Type": "Real32",
+        "Value": "25"
+       },
+       {
+        "Name": "AbsorptionMidHigh",
+        "Type": "Real32",
+        "Value": "10"
+       },
+       {
+        "Name": "AbsorptionHigh",
+        "Type": "Real32",
+        "Value": "9"
+       },
+       {
+        "Name": "Scattering",
+        "Type": "Real32",
+        "Value": "0"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "Id": "1918721448",
+    "Type": "User",
+    "Language": "SFX",
+    "Hash": "{19CACBD5-4F92-B97C-EE6B-60F5CBABCD46}",
+    "ShortName": "TP1_Unity",
+    "Path": "TP1_Unity.bnk",
+    "Media": [
+     {
+      "Id": "9478094",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "WINDVege-LR_Taiwan-Wind, Vegetation, Moving Grass, Reed, Birds, Daytime, Taipei, 01.wav",
+      "CachePath": "97/{979E9843-4927-1693-2123-3CF5E0C2389A}.wem"
+     },
+     {
+      "Id": "38687184",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 17.wav",
+      "CachePath": "90/{90A31848-0E5C-60EA-7B37-288C2297EF1C}.wem"
+     },
+     {
+      "Id": "47448921",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "WINDVege-LR_Taiwan-Wind, Vegetation, Moving Grass, Reed, Birds, Daytime, Taipei, 03.wav",
+      "CachePath": "04/{04EB66C4-25BA-F4CF-E1FA-91C757E21E98}.wem"
+     },
+     {
+      "Id": "48887860",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 20.wav",
+      "CachePath": "F3/{F3D5DEF1-383B-7AF7-7C35-C42C77D91078}.wem"
+     },
+     {
+      "Id": "61035366",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Gravel_09.wav",
+      "CachePath": "07/{0717D652-3092-4DFB-3832-957B34091E8E}.wem"
+     },
+     {
+      "Id": "75477673",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Gravel_06.wav",
+      "CachePath": "44/{44C4E928-D736-1131-7CCE-0D98AE0D8FB5}.wem"
+     },
+     {
+      "Id": "90330303",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Grass_04.wav",
+      "CachePath": "7D/{7D4F4134-A69E-0D66-DD59-B842B879809A}.wem"
+     },
+     {
+      "Id": "96085546",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 08.wav",
+      "CachePath": "1C/{1CEBE9EE-4AAB-276A-6926-86BC99DB3465}.wem"
+     },
+     {
+      "Id": "96888364",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Gravel_07.wav",
+      "CachePath": "BE/{BECFD5FA-2C34-4B68-D983-E33DF0D7FFF4}.wem"
+     },
+     {
+      "Id": "96904116",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Boots_04.wav",
+      "CachePath": "E0/{E0DA2C39-D554-3A00-A04E-E6EF3A0220F0}.wem"
+     },
+     {
+      "Id": "101319011",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "WINDVege-LR_Taiwan-Wind, Vegetation, Moving Grass, Reed, Birds, Daytime, Taipei, 04.wav",
+      "CachePath": "9D/{9DBD03C5-1AB1-77E1-0198-38308E1C6240}.wem"
+     },
+     {
+      "Id": "121949616",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Grass_02.wav",
+      "CachePath": "7F/{7F2F21B0-4DF4-DC69-6DFE-B5C71B388469}.wem"
+     },
+     {
+      "Id": "162282518",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Water_04.wav",
+      "CachePath": "C9/{C90D83F9-FD25-AD4E-8EBF-8498FC7EF152}.wem"
+     },
+     {
+      "Id": "169578347",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 01.wav",
+      "CachePath": "BF/{BF331428-41C5-55B8-0CCE-508AFF5E6403}.wem"
+     },
+     {
+      "Id": "169674668",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Gravel_10.wav",
+      "CachePath": "1A/{1AA0944F-2B44-0D7B-670C-E1BF493B2B38}.wem"
+     },
+     {
+      "Id": "196179185",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Water_03.wav",
+      "CachePath": "63/{63B0CB6F-144C-45B6-4738-93EE94B43542}.wem"
+     },
+     {
+      "Id": "212297623",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Water_05.wav",
+      "CachePath": "D8/{D88BC579-41E3-AA7B-6F62-E9A78374139D}.wem"
+     },
+     {
+      "Id": "261064542",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Water_02.wav",
+      "CachePath": "3F/{3F7E478E-30BB-CFCB-7A52-23CB0EA920DE}.wem"
+     },
+     {
+      "Id": "268127892",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Heartbeat.wav",
+      "CachePath": "D1/{D1441718-25E7-385B-5D04-0CE1348B55ED}.wem"
+     },
+     {
+      "Id": "268292605",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "WATRFlow_Steady Water Flow Under Rocks 01_SLK_WATERSOUNDS.wav",
+      "CachePath": "50/{50207E74-0C9F-4153-F366-64EA3C2D94A5}.wem"
+     },
+     {
+      "Id": "275453558",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 06.wav",
+      "CachePath": "A6/{A6CE2B79-A2FE-FF24-D910-CF010A698E9A}.wem"
+     },
+     {
+      "Id": "299234432",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 18.wav",
+      "CachePath": "CA/{CAD29EB4-2C78-C23F-08E8-CF1E662C021E}.wem"
+     },
+     {
+      "Id": "303906752",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Water_01.wav",
+      "CachePath": "9C/{9C0E82A7-E4B8-8085-8532-8BEE622246DA}.wem"
+     },
+     {
+      "Id": "309553333",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Grass_05.wav",
+      "CachePath": "15/{154FA146-EBE0-E872-8348-480EC17AF6D3}.wem"
+     },
+     {
+      "Id": "329051993",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 05.wav",
+      "CachePath": "78/{7800EB1F-3BD3-82F3-060B-91D032E791D3}.wem"
+     },
+     {
+      "Id": "330425802",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 13.wav",
+      "CachePath": "7C/{7CD5DCA0-0B49-4F69-5316-6773D27D7EB9}.wem"
+     },
+     {
+      "Id": "346015651",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Boots_07.wav",
+      "CachePath": "47/{4794A9E1-10C2-B63E-6BA2-B2BD79EADDA6}.wem"
+     },
+     {
+      "Id": "366605693",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 10.wav",
+      "CachePath": "19/{192C8C8E-3CB9-B670-D47D-C2B205F71CD8}.wem"
+     },
+     {
+      "Id": "395195758",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Boots_03.wav",
+      "CachePath": "00/{0017329D-832F-08BD-BB4D-AE1EE0F9197C}.wem"
+     },
+     {
+      "Id": "407318012",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Boots_08.wav",
+      "CachePath": "D2/{D24A6360-1F79-77B9-1039-AFE1EDF710E6}.wem"
+     },
+     {
+      "Id": "434074605",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "WINDVege-LR_Taiwan-Wind, Vegetation, Moving Grass, Reed, Birds, Daytime, Taipei, 02.wav",
+      "CachePath": "A1/{A10A5C9F-736A-0DE4-E420-4F25A737C0B7}.wem"
+     },
+     {
+      "Id": "435046331",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 08.wav",
+      "CachePath": "72/{723630DD-801D-6703-8C3C-41E008064632}.wem"
+     },
+     {
+      "Id": "446029919",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\HurtMoan.wav",
+      "CachePath": "76/{76663E59-CCE8-1B28-6D64-628FE8C59902}.wem"
+     },
+     {
+      "Id": "463142948",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "BIRDCrow-LR_Taiwan-Birds, Crow, Cawing, Park, Forest, Taipei, 02.wav",
+      "CachePath": "58/{58796CBE-0680-49E7-41ED-D377493A0AFE}.wem"
+     },
+     {
+      "Id": "482563619",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Gravel_04.wav",
+      "CachePath": "70/{70C66123-160F-2474-4BD4-BC9D66D323CD}.wem"
+     },
+     {
+      "Id": "486038155",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Gravel_05.wav",
+      "CachePath": "2C/{2C7F7E50-4CCF-741F-334B-63A5A05E2469}.wem"
+     },
+     {
+      "Id": "505666584",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 05.wav",
+      "CachePath": "F1/{F1B28FC3-D5FE-52B8-1A4E-510569C1B8AF}.wem"
+     },
+     {
+      "Id": "527544704",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 13.wav",
+      "CachePath": "50/{507D2658-EA91-DCD0-7230-3F3794672A6A}.wem"
+     },
+     {
+      "Id": "528958135",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 11.wav",
+      "CachePath": "52/{52B1285D-DDF8-0993-8F33-FED7158C8327}.wem"
+     },
+     {
+      "Id": "529340328",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 04.wav",
+      "CachePath": "C7/{C78ED5BD-8976-D994-39EC-60F40B1297DA}.wem"
+     },
+     {
+      "Id": "558450650",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Boots_06.wav",
+      "CachePath": "27/{27F087F0-7F97-D6C8-1B25-7AF4BC669F1C}.wem"
+     },
+     {
+      "Id": "597284388",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 03.wav",
+      "CachePath": "06/{06CAC77D-2944-F730-61A9-E6FF156514F7}.wem"
+     },
+     {
+      "Id": "603515805",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 12.wav",
+      "CachePath": "49/{499A5EB9-F669-4769-47FF-B05343464C96}.wem"
+     },
+     {
+      "Id": "610973792",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Boots_01.wav",
+      "CachePath": "6B/{6B955CC0-C75C-BAEE-432E-12D3DE479440}.wem"
+     },
+     {
+      "Id": "640250587",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Gravel_03.wav",
+      "CachePath": "2B/{2B86078E-C244-FCF9-CF26-98D2974988BA}.wem"
+     },
+     {
+      "Id": "653860717",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Gravel_02.wav",
+      "CachePath": "FB/{FBB491C9-D98E-A81E-20D9-F0A94CBA028B}.wem"
+     },
+     {
+      "Id": "657454505",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 02.wav",
+      "CachePath": "D3/{D35C1C50-4F67-236C-C437-D96A2B9E9E5D}.wem"
+     },
+     {
+      "Id": "669291818",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 14.wav",
+      "CachePath": "83/{8337271E-641B-8BFB-9AA8-F40AC2D11856}.wem"
+     },
+     {
+      "Id": "705195370",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "BIRDCrow-LR_Taiwan-Birds, Crow, Cawing, Park, Forest, Taipei, 05.wav",
+      "CachePath": "D7/{D7DC8C76-6C6A-EFEF-A61B-1D86464A4F33}.wem"
+     },
+     {
+      "Id": "714324187",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Gravel_08.wav",
+      "CachePath": "B8/{B84DA7FD-5219-C478-DE49-5002FA167B5F}.wem"
+     },
+     {
+      "Id": "714685913",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 12.wav",
+      "CachePath": "CB/{CBB7A5F0-01C7-E678-5A7D-0DE79E863A6A}.wem"
+     },
+     {
+      "Id": "734573565",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Breathing.wav",
+      "CachePath": "E6/{E631E005-7CB6-5A32-CAFC-424330E5D86A}.wem"
+     },
+     {
+      "Id": "744319191",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 07.wav",
+      "CachePath": "4D/{4D1F71C6-2A4C-CC98-8680-375469C318D8}.wem"
+     },
+     {
+      "Id": "779317129",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 09.wav",
+      "CachePath": "9E/{9EF17268-0840-6423-ECC8-E987DE75F16F}.wem"
+     },
+     {
+      "Id": "779903267",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 01.wav",
+      "CachePath": "79/{79F99779-6523-1655-4E39-9DE237087B3E}.wem"
+     },
+     {
+      "Id": "790225800",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 11.wav",
+      "CachePath": "A5/{A5CB7DCA-3315-9EC7-1326-805D9C676B54}.wem"
+     },
+     {
+      "Id": "796791696",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 09.wav",
+      "CachePath": "DD/{DD2D244C-E7DA-A06C-02F0-E113F711106F}.wem"
+     },
+     {
+      "Id": "816581576",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Grass_08.wav",
+      "CachePath": "C8/{C843678C-223D-88D4-D68B-434CE8F86F49}.wem"
+     },
+     {
+      "Id": "825232763",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 03.wav",
+      "CachePath": "1A/{1A1A6752-258F-7D73-E912-CB29949D30F3}.wem"
+     },
+     {
+      "Id": "831145866",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "BIRDCrow-LR_Taiwan-Birds, Crow, Cawing, Park, Forest, Taipei, 01.wav",
+      "CachePath": "29/{2955FD09-B5B1-63EA-CAFF-0AA1A677EC52}.wem"
+     },
+     {
+      "Id": "839665299",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Boots_05.wav",
+      "CachePath": "51/{516FDA4D-170C-9375-069E-BA95B056137A}.wem"
+     },
+     {
+      "Id": "878457385",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Grass_07.wav",
+      "CachePath": "8E/{8ED27EA1-B7B7-D79F-E689-E688329326FD}.wem"
+     },
+     {
+      "Id": "896345850",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "WINDVege-LR_Taiwan-Wind, Vegetation, Moving Grass, Reed, Birds, Daytime, Taipei, 05.wav",
+      "CachePath": "4D/{4D563A0C-EF47-6622-4DF5-8665DFC987CF}.wem"
+     },
+     {
+      "Id": "897391639",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Grass_03.wav",
+      "CachePath": "83/{838C357E-BAFA-65EC-6CCE-C23EB35F3636}.wem"
+     },
+     {
+      "Id": "905774081",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 19.wav",
+      "CachePath": "9C/{9C39BAA0-7E14-E096-262A-003A495606BA}.wem"
+     },
+     {
+      "Id": "945413631",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 10.wav",
+      "CachePath": "A4/{A4ACA9C3-BC21-A451-2AAD-7EF71D80974E}.wem"
+     },
+     {
+      "Id": "950300148",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 16.wav",
+      "CachePath": "D1/{D1A06523-AEF4-DB39-EF02-DE0F14DA45DA}.wem"
+     },
+     {
+      "Id": "965085736",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Dripping_Water.wav",
+      "CachePath": "67/{67556618-82D0-06C5-E2D9-DD98ED60089C}.wem"
+     },
+     {
+      "Id": "968639553",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Tap_Stone.wav",
+      "CachePath": "9A/{9A93239E-D22F-0ADA-E72B-43FCA9A74A7B}.wem"
+     },
+     {
+      "Id": "973983468",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Boots_09.wav",
+      "CachePath": "E5/{E5F34F05-8E5D-69D6-B0BA-8B7FD45CE8D4}.wem"
+     },
+     {
+      "Id": "982412026",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 07.wav",
+      "CachePath": "B4/{B40C1957-E2A7-ED5A-EFDB-5E470D1A7317}.wem"
+     },
+     {
+      "Id": "987053379",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 02.wav",
+      "CachePath": "0A/{0AF67B0C-6C52-A10A-6D04-89DCE92488C9}.wem"
+     },
+     {
+      "Id": "1009471492",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Grass_06.wav",
+      "CachePath": "46/{46E966C8-C196-FC52-7A81-F9139CAF1430}.wem"
+     },
+     {
+      "Id": "1016437004",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "BIRDCrow-LR_Taiwan-Birds, Crow, Cawing, Wings, Fly, Park, Forest, Taipei.wav",
+      "CachePath": "3E/{3E9A7F8F-5BBA-4645-56FE-0572826F581F}.wem"
+     },
+     {
+      "Id": "1018806072",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Grass_01.wav",
+      "CachePath": "83/{83A1072F-78ED-F899-EA19-F825A91B89C6}.wem"
+     },
+     {
+      "Id": "1022055489",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Gravel_01.wav",
+      "CachePath": "D2/{D287E386-300B-13EE-D541-64F05026DE68}.wem"
+     },
+     {
+      "Id": "1023237718",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Grass_09.wav",
+      "CachePath": "C3/{C3D8A0E3-B81A-2ECF-4947-1DF2BD623426}.wem"
+     },
+     {
+      "Id": "1024192534",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "WATRFlow-LR_Thailand-Water, Flow, River, Birds, Distance Rooster, Calm, Daytime.wav",
+      "CachePath": "C0/{C03C82CC-1B4A-C90C-84CA-43083D1DD693}.wem"
+     },
+     {
+      "Id": "1049464813",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 04.wav",
+      "CachePath": "D3/{D34FABC7-F84F-C98F-CF89-CCC021F51418}.wem"
+     },
+     {
+      "Id": "1053483067",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 06.wav",
+      "CachePath": "FD/{FD095BB1-815A-9169-2F28-159AFF523585}.wem"
+     },
+     {
+      "Id": "1072466402",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX\\FS_Boots_02.wav",
+      "CachePath": "B8/{B84BCC7E-7754-D03B-44B6-252ACC453AD8}.wem"
+     },
+     {
+      "Id": "1073420255",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "WATRDrip_Fast Dripping Water 01_SLK_WATERSOUNDS.wav",
+      "CachePath": "F7/{F7CD71B0-F750-DBB5-AFE1-2B977B6B2312}.wem"
+     }
+    ],
+    "Plugins": {
+     "Custom": [
+      {
+       "Id": "672363430",
+       "Name": "Silence",
+       "LibName": "Wwise Silence",
+       "LibId": "6619138"
+      }
+     ]
+    },
+    "Events": [
+     {
+      "Id": "1002588318",
+      "Name": "Play_Amb_Bosque",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "9478094"
+       },
+       {
+        "Id": "38687184"
+       },
+       {
+        "Id": "47448921"
+       },
+       {
+        "Id": "48887860"
+       },
+       {
+        "Id": "96085546"
+       },
+       {
+        "Id": "101319011"
+       },
+       {
+        "Id": "169578347"
+       },
+       {
+        "Id": "275453558"
+       },
+       {
+        "Id": "299234432"
+       },
+       {
+        "Id": "329051993"
+       },
+       {
+        "Id": "330425802"
+       },
+       {
+        "Id": "366605693"
+       },
+       {
+        "Id": "434074605"
+       },
+       {
+        "Id": "435046331"
+       },
+       {
+        "Id": "463142948"
+       },
+       {
+        "Id": "505666584"
+       },
+       {
+        "Id": "527544704"
+       },
+       {
+        "Id": "528958135"
+       },
+       {
+        "Id": "529340328"
+       },
+       {
+        "Id": "597284388"
+       },
+       {
+        "Id": "603515805"
+       },
+       {
+        "Id": "657454505"
+       },
+       {
+        "Id": "669291818"
+       },
+       {
+        "Id": "705195370"
+       },
+       {
+        "Id": "714685913"
+       },
+       {
+        "Id": "744319191"
+       },
+       {
+        "Id": "779317129"
+       },
+       {
+        "Id": "779903267"
+       },
+       {
+        "Id": "790225800"
+       },
+       {
+        "Id": "796791696"
+       },
+       {
+        "Id": "825232763"
+       },
+       {
+        "Id": "831145866"
+       },
+       {
+        "Id": "896345850"
+       },
+       {
+        "Id": "905774081"
+       },
+       {
+        "Id": "945413631"
+       },
+       {
+        "Id": "950300148"
+       },
+       {
+        "Id": "982412026"
+       },
+       {
+        "Id": "987053379"
+       },
+       {
+        "Id": "1016437004"
+       },
+       {
+        "Id": "1049464813"
+       },
+       {
+        "Id": "1053483067"
+       }
+      ],
+      "PluginRefs": {
+       "Custom": [
+        {
+         "Id": "672363430"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "1165316841",
+      "Name": "Play_Amb_Cueva",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "965085736"
+       },
+       {
+        "Id": "968639553"
+       }
+      ],
+      "AuxBusRefs": [
+       {
+        "Id": "2867456295",
+        "Name": "Aux_Reverb_Cueva"
+       }
+      ]
+     },
+     {
+      "Id": "1666527425",
+      "Name": "Play_Amb_Rio",
+      "DurationType": "OneShot",
+      "DurationMin": "69.267685",
+      "DurationMax": "69.267685",
+      "MediaRefs": [
+       {
+        "Id": "268292605"
+       },
+       {
+        "Id": "1024192534"
+       },
+       {
+        "Id": "1073420255"
+       }
+      ]
+     },
+     {
+      "Id": "3854155799",
+      "Name": "Play_Footsteps",
+      "DurationType": "Infinite",
+      "AuxBusRefs": [
+       {
+        "Id": "399364303",
+        "Name": "Aux_Reverb_PasosCueva"
+       }
+      ],
+      "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "2615620554",
+         "Id": "2185786256"
+        },
+        "MediaRefs": [
+         {
+          "Id": "61035366"
+         },
+         {
+          "Id": "96888364"
+         },
+         {
+          "Id": "196179185"
+         },
+         {
+          "Id": "212297623"
+         },
+         {
+          "Id": "303906752"
+         },
+         {
+          "Id": "486038155"
+         },
+         {
+          "Id": "640250587"
+         },
+         {
+          "Id": "1022055489"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "2615620554",
+         "Id": "2654748154"
+        },
+        "MediaRefs": [
+         {
+          "Id": "196179185"
+         },
+         {
+          "Id": "212297623"
+         },
+         {
+          "Id": "303906752"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "2615620554",
+         "Id": "2305815328",
+         "Default": "true"
+        },
+        "MediaRefs": [
+         {
+          "Id": "196179185"
+         },
+         {
+          "Id": "212297623"
+         },
+         {
+          "Id": "303906752"
+         },
+         {
+          "Id": "346015651"
+         },
+         {
+          "Id": "395195758"
+         },
+         {
+          "Id": "610973792"
+         },
+         {
+          "Id": "839665299"
+         },
+         {
+          "Id": "973983468"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "2615620554",
+         "Id": "4248645337"
+        },
+        "MediaRefs": [
+         {
+          "Id": "196179185"
+         },
+         {
+          "Id": "212297623"
+         },
+         {
+          "Id": "303906752"
+         },
+         {
+          "Id": "309553333"
+         },
+         {
+          "Id": "878457385"
+         },
+         {
+          "Id": "897391639"
+         },
+         {
+          "Id": "1018806072"
+         },
+         {
+          "Id": "1023237718"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "2615620554",
+         "Id": "2185786256"
+        },
+        "MediaRefs": [
+         {
+          "Id": "75477673"
+         },
+         {
+          "Id": "162282518"
+         },
+         {
+          "Id": "169674668"
+         },
+         {
+          "Id": "261064542"
+         },
+         {
+          "Id": "482563619"
+         },
+         {
+          "Id": "653860717"
+         },
+         {
+          "Id": "714324187"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "2615620554",
+         "Id": "2654748154"
+        },
+        "MediaRefs": [
+         {
+          "Id": "162282518"
+         },
+         {
+          "Id": "261064542"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "2615620554",
+         "Id": "2305815328",
+         "Default": "true"
+        },
+        "MediaRefs": [
+         {
+          "Id": "96904116"
+         },
+         {
+          "Id": "162282518"
+         },
+         {
+          "Id": "261064542"
+         },
+         {
+          "Id": "407318012"
+         },
+         {
+          "Id": "558450650"
+         },
+         {
+          "Id": "1072466402"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "2615620554",
+         "Id": "4248645337"
+        },
+        "MediaRefs": [
+         {
+          "Id": "90330303"
+         },
+         {
+          "Id": "121949616"
+         },
+         {
+          "Id": "162282518"
+         },
+         {
+          "Id": "261064542"
+         },
+         {
+          "Id": "816581576"
+         },
+         {
+          "Id": "1009471492"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "Id": "1807691164",
+      "Name": "Play_HurtMoan",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "446029919"
+       }
+      ]
+     },
+     {
+      "Id": "3484932502",
+      "Name": "Play_Jugador_Cansancio",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "268127892"
+       },
+       {
+        "Id": "734573565"
+       }
+      ],
+      "AuxBusRefs": [
+       {
+        "Id": "2867456295",
+        "Name": "Aux_Reverb_Cueva"
+       }
+      ]
+     },
+     {
+      "Id": "3391162429",
+      "Name": "Set_Recinto_Cueva",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "ActionSetState": [
+       {
+        "GroupId": "243029935",
+        "Id": "2274601469",
+        "Name": "Cueva"
+       }
+      ]
+     },
+     {
+      "Id": "2332336147",
+      "Name": "Set_Recinto_Exterior",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "ActionSetState": [
+       {
+        "GroupId": "243029935",
+        "Id": "2213992659",
+        "Name": "Exterior"
+       }
+      ]
+     },
+     {
+      "Id": "3051728824",
+      "Name": "Stop_Amb_Bosque",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "2739742427",
+      "Name": "Stop_Amb_Cueva",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "1133667763",
+      "Name": "Stop_Amb_Rio",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "2963349357",
+      "Name": "Stop_Footsteps",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "2822004294",
+      "Name": "Stop_HurtMoan",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "3277236340",
+      "Name": "Stop_Jugador_Cansancio",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     }
+    ],
+    "GameParameters": [
+     {
+      "Id": "3124931783",
+      "Name": "Cansancio_Jugador"
+     },
+     {
+      "Id": "3677180323",
+      "Name": "Health"
+     },
+     {
+      "Id": "3727917063",
+      "Name": "DistanceToRiver"
+     }
+    ],
+    "StateGroups": [
+     {
+      "Id": "243029935",
+      "Name": "Recinto",
+      "States": [
+       {
+        "Id": "748895195",
+        "Name": "None"
+       },
+       {
+        "Id": "2213992659",
+        "Name": "Exterior"
+       },
+       {
+        "Id": "2274601469",
+        "Name": "Cueva"
+       }
+      ]
+     }
+    ],
+    "SwitchGroups": [
+     {
+      "Id": "2615620554",
+      "Name": "Footstep_Type",
+      "Switches": [
+       {
+        "Id": "2185786256",
+        "Name": "Gravel"
+       },
+       {
+        "Id": "2305815328",
+        "Name": "Boots"
+       },
+       {
+        "Id": "2654748154",
+        "Name": "Water"
+       },
+       {
+        "Id": "4248645337",
+        "Name": "Grass"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{8E643E9B-9A86-E30C-45E4-CC43F1EE1FAA}"
+ }
+}

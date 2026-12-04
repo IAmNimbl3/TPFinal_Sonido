@@ -1,0 +1,50 @@
+[
+  {
+    "name": "AbedulOtono",
+    "preview": "01a2425a-88af-77ea-b61a-af5f75e419a1",
+    "refine": {
+      "task_id": "01a2425c-0711-75a3-97a9-a53dfbeee80a",
+      "status": "PENDING",
+      "message": "Text-to-3D refine task created successfully. Task ID: 01a2425c-0711-75a3-97a9-a53dfbeee80a",
+      "estimated_time": "2-3 minutes"
+    },
+    "prompt": "A single graceful mature birch tree, tall slender white peeling bark with charcoal scars, airy irregular broad crown of many small golden ochre and pale amber leaves in delicate branching sprays, visible branch structure, natural asymmetry, temperate autumn forest, refined stylized realism for a premium indie adventure environment, slender silhouette, NO terraced horizontal foliage discs, no rounded blobs, no pot, no ground, isolated full tree with roots at base.",
+    "credits": 15
+  },
+  {
+    "name": "CedroBosque",
+    "preview": "01a2425a-90d8-7601-ae01-58e2d442c620",
+    "refine": {
+      "task_id": "01a2425c-1042-7232-8a48-44516d3274b7",
+      "status": "PENDING",
+      "message": "Text-to-3D refine task created successfully. Task ID: 01a2425c-1042-7232-8a48-44516d3274b7",
+      "estimated_time": "2-3 minutes"
+    },
+    "prompt": "Single mature western red cedar tree, naturally tapered tall conical silhouette, drooping fine feathery branch sprays and layered dense deep forest green needle foliage, reddish furrowed trunk visible at base, asymmetrical wind shaped boughs, refined stylized realism forest adventure game asset, detailed believable botanical branching, not toy, NOT stacked horizontal disks or umbrella slabs, no ground base, no pot, isolated entire tree.",
+    "credits": 15
+  },
+  {
+    "name": "RobleMusgo",
+    "preview": "01a2425a-99c6-72cc-9031-f2b570f055e1",
+    "refine": {
+      "task_id": "01a2425c-1924-712d-bee7-91bfece11387",
+      "status": "PENDING",
+      "message": "Text-to-3D refine task created successfully. Task ID: 01a2425c-1924-712d-bee7-91bfece11387",
+      "estimated_time": "2-3 minutes"
+    },
+    "prompt": "Single old temperate oak tree with a broad irregular spreading canopy, sturdy twisting mossy dark brown trunk, branching limbs visible through airy clusters of small sage olive green leaves, natural leafy crown with organic silhouette, expressive but believable botanical form, high quality stylized realism for premium indie woodland ruins environment, not cartoon blobs, not horizontal disks, no ground patch no pot, entire tree.",
+    "credits": 15
+  },
+  {
+    "name": "ArbolSeco",
+    "preview": "01a2425a-a16b-761d-9e37-6120c25a0897",
+    "refine": {
+      "task_id": "01a2425c-235d-77ce-8475-c1588d930acc",
+      "status": "PENDING",
+      "message": "Text-to-3D refine task created successfully. Task ID: 01a2425c-235d-77ce-8475-c1588d930acc",
+      "estimated_time": "2-3 minutes"
+    },
+    "prompt": "Single weathered dead tree with elegant crooked silhouette and six branching bare limbs, pale gray aged bark with moss at the roots, broken top, forest ruin environment storytelling prop, natural wood grain and fine branch taper, premium stylized realism game asset, no leaves no ground base no pot, entire tree isolated.",
+    "credits": 15
+  }
+]

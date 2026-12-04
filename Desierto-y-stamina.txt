@@ -1,0 +1,23 @@
+CAÑÓN DEL OCASO — ampliación del TP1
+
+Acceso: desde el sendero inicial del bosque, seguir el cartel hacia la izquierda/oeste. El paso de arenisca conecta sin carga con el cañón, el arco erosionado y la posta abandonada.
+
+16 modelos nuevos generados y texturizados con Meshy: 240 créditos adicionales (16 × 5 de geometría + 16 × 10 de texturas). Prompts, IDs y desglose en Meshy-Desierto.json. Assets importados en Assets/TP1/Art/Meshy.
+Decoración: acantilados estratificados, arco, agujas, rocas, lajas, dunas, dos cactus, agaves, matorrales, acacias, madera seca, portal, muros, ánforas y carreta.
+Suelo continuo con colisión, shader de ondulaciones de arena y transición de terreno/niebla desde el bosque. El sendero principal queda libre.
+
+Sprint: 20 segundos desde stamina completa. Recuperación de 0 a 100 en 10 segundos, después de 1,5 segundos sin correr. Al agotarse, requiere recuperar el 25 % para volver a correr. No consume stamina en pausa ni al correr contra una pared sin desplazarse. La barra usa un sprite de relleno real y cambia de color al agotarse. El RTPC de cansancio sigue el esfuerzo de forma gradual.
+
+Audio: no se crearon ambientes para el desierto. Allí se detienen bosque, río y cueva. Los sonidos del personaje existentes se conservan. Al volver se restaura el ambiente correspondiente.
+
+Verificado en Unity Play:
+- Recorrido real desde el bosque hasta la posta y regreso parcial, a 5,7 m/s, sin bloqueos.
+- Agotamiento a los 20,001 segundos; recuperación y desbloqueo al 25 %.
+- Barra visual al 50 % y vida al 75 %.
+- Consulta nativa Wwise: ningún ambiente en desierto, bosque+río al regresar, cueva aislada dentro de ella.
+- Cero errores actuales de compilación/Console. Persiste la advertencia previa del puerto de mensajería de Visual Studio.
+Evidencias en Verificacion/Desierto-sprint.csv, Desierto-audio.txt, Desierto-paso.txt y Stamina-media.png.
+Capturas: Vista-Desierto-Paso.png, Vista-Desierto-Canon.png, Vista-Desierto-Posta.png.
+No se generó un ejecutable standalone.
+
+Respaldo previo en Respaldos/AntesDesierto. El constructor completo de escena incluye DesertExpansion.Apply() para conservar la ampliación al reconstruir.

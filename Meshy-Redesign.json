@@ -1,0 +1,66 @@
+[
+  {
+    "name": "SueloBosque",
+    "poly": 14000,
+    "prompt": "Game environment modular forest ground patch, wide almost flat 6 meter square natural uneven terrain surface, thin edges, dense rich dark brown soil, embedded small gray stones, scattered dry needles, small moss clumps and exposed roots, no trees no grass blades no tall objects, realistic weathered temperate conifer woodland, tileable irregular edges, surface height variation under 20 centimeters, no pedestal",
+    "preview": "01a24206-f817-70af-8a3e-61928b0d3ba9",
+    "refine": "01a2420a-3964-76a5-a05f-42414de420f3",
+    "credits": 15
+  },
+  {
+    "name": "SenderoPiedra",
+    "poly": 12000,
+    "prompt": "Modular ancient forest stone path floor section, wide flat rectangular 4 meter by 6 meter patch, worn irregular gray flagstones embedded in earth, broken edges, small cracks and olive moss between stones, gentle uneven walkable surface no stairs, realistic abandoned ancient sanctuary mountain forest, no base pedestal no walls no plants",
+    "preview": "01a24207-080b-765b-b4c8-4c2dfe29da41",
+    "refine": "01a2420a-4103-7436-bbc9-eef8a583f24d",
+    "credits": 15
+  },
+  {
+    "name": "Acantilado",
+    "poly": 15000,
+    "prompt": "Large modular vertical cliff rock wall, weathered layered gray granite and limestone, strong angular broken strata and deep natural crevices, massive 12 meter high broad rock face, irregular silhouette sloping upper edge, sparse olive moss in cracks, realistic mountainous forest canyon game environment, isolated rock wall no terrain base, no architecture",
+    "preview": "01a24207-1299-70d8-886d-2ce5dc51e20a",
+    "refine": "01a2420a-4f99-70ad-8365-1e1f53810fad",
+    "credits": 15
+  },
+  {
+    "name": "ArcoRuina",
+    "poly": 15000,
+    "prompt": "Ancient monumental broken stone arch portal, tall two rectangular carved pillars supporting a partially fractured curved arch, hollow wide walkable opening, weathered limestone granite with subtle geometric circular carved motifs, missing chunks and stepped buttresses, moss in crevices, realistic abandoned forest sanctuary inspired by ancient fantasy ruins, no ground base, no back wall, no glowing magic",
+    "preview": "01a24207-354f-701a-b843-0cfb442c43b3",
+    "refine": "01a2420a-56bb-71a7-bee6-54d6c66080ac",
+    "credits": 15
+  },
+  {
+    "name": "ColumnaRota",
+    "poly": 9000,
+    "prompt": "Ancient broken square stone column leaning slightly, weathered gray limestone with circular geometric engraved relief and chipped stepped plinth, fractured top, moss creeping over lower stones, abandoned mountain forest temple ruin, realistic game environment prop, isolated column, no terrain base",
+    "preview": "01a24207-3d69-72b8-9f7c-74871bbaf0d9",
+    "refine": "01a2420a-5f02-712f-b0aa-db9d6c401f2a",
+    "credits": 15
+  },
+  {
+    "name": "Escombros",
+    "poly": 7000,
+    "prompt": "Small scattered cluster of broken ancient stone masonry rubble, seven angular weathered granite blocks and fragments loosely arranged on the ground with gaps, irregular sizes, mossy dusty gray surface, realistic forest temple ruin game prop, no pedestal no solid terrain base, low flat profile",
+    "preview": "01a24207-457c-74e7-82df-b4e6467632cc",
+    "refine": "01a2420a-691b-7477-aa79-8accf69c5f3b",
+    "credits": 15
+  },
+  {
+    "name": "Raices",
+    "poly": 9000,
+    "prompt": "Old broken tree stump with wide exposed sprawling twisting roots, weathered dark brown bark, jagged hollow broken trunk top, green moss patches, roots spreading close to ground, realistic temperate old growth forest game asset, no ground disk no soil base, isolated organic stump",
+    "preview": "01a24207-4ff3-77d2-b4ce-1560295155b8",
+    "refine": "01a2420a-72e4-716e-9bdb-ba34b9ee75e1",
+    "credits": 15
+  },
+  {
+    "name": "ArbustoRojo",
+    "poly": 6500,
+    "prompt": "Dense low woodland shrub with many small deep burgundy crimson and muted rusty red leaves on fine woody twigs, rounded irregular silhouette, natural autumn mountain forest understory plant, realistic game environment foliage asset, isolated shrub no pot no soil base, maximum height about one meter",
+    "preview": "01a24207-584c-7076-a6b5-f9fcf1f9401f",
+    "refine": "01a2420a-7af6-7683-a343-d1d6232c64a3",
+    "credits": 15
+  }
+]

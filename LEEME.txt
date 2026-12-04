@@ -1,64 +1,52 @@
-BOSQUE SONORO — TP1 DE SONIDO
+BOSQUE SONORO — REVISIÓN COMPACTA
+Unity 6000.3.11f1 / URP
+Abrir Assets/TP1/Scenes/BosqueSonoro.unity y pulsar Play.
 
-Estado: escena creada y guardada; revisión visual y prueba en Play pendientes.
-Unity: 6000.3.11f1 (Unity 6.3 LTS), Universal Render Pipeline.
-Escena: Assets/TP1/Scenes/BosqueSonoro.unity
+Terreno: 90 x 90 metros (antes 180 x 180). El personaje conserva escala humana.
+Recorrido: bosque, ruinas, vado del río y cueva.
+WASD caminar, mouse mirar, Shift correr, H alternar herida, F linterna, R reiniciar, Esc liberar cursor.
 
-CONTENIDO
-Terreno de 180 x 180 metros con relieve, valle y cauce; sendero de grava;
-pasto con geometría y viento; bosque de pinos y coihues; helechos, troncos,
-rocas y orillas; río con vado; cueva con túnel y balizas; señalética y HUD.
-Seis modelos generados en Meshy con texturas 2K y mapas PBR (90 créditos).
-La distribución es determinista. El código generador está en
-Assets/TP1/Editor/ForestSceneBuilder.cs (menú TP1/Construir bosque sonoro).
-Ese comando reconstruye la escena: no usar sobre cambios manuales sin guardar
-una copia primero.
+Meshy: 14 modelos texturados en total. Esta revisión suma suelo forestal, sendero de piedra, acantilado, arco, columna, escombros, raíces y arbusto rojo. Costo de esta revisión: 120 créditos; total de ambas generaciones: 210 créditos. IDs y prompts en Meshy-Provenance.json y Meshy-Redesign.json.
 
-CONTROLES PREPARADOS
-WASD: caminar. Mouse: mirar. Shift: correr.
-H: alternar vida normal/herida (100/10). F: linterna.
-R: regresar al punto inicial. Escape: liberar cursor/pausar movimiento.
-Pendiente verificar estos controles en Play, colisiones y cámara.
+Validación: escena reconstruida y guardada desde el editor; scripts compilan. Play avanzó de frame 3581 a 7977, personaje sobre terreno con isGrounded=True. Se revisaron capturas del recorrido y entrada de cueva. No se realizó todavía una prueba completa del recorrido ni un build de entrega.
 
-WWISE
-Fuente: F:\Sonido\TP1-Sonido\TP1.wproj
-Versión del proyecto: 2024.1.17.9170.
-Se creó TP1_Unity en Wwise y se generó el banco con los 14 eventos.
-Init.bnk y TP1_Unity.bnk están en Assets/StreamingAssets/Wwise/Windows.
-El banco TP1_Unity mide 87.494.599 bytes.
-El banco nuevo puede quedar pendiente de guardar en el editor Wwise abierto.
+INTEGRACIONES:
+- Wwise: integración nativa 2024.1.17.4179 (SDK 2024.1.17.9170) instalada para Windows. AkInitializer, AkAudioListener y AkGameObj configurados; TP1_Unity se carga antes de publicar eventos. Proyecto fuente F:/Sonido/TP1-Sonido/TP1.wproj vinculado, definición de banco y metadatos JSON guardados. Bancos completos en StreamingAssets/Wwise/Windows. Verificado en Play: AK_Success, cinco eventos activos, estado Cueva, switch Water, RTPC Health=10. Capturas de salida con señal estéreo en Verificacion/Bosque.wav y Cueva.wav. Último ciclo de Play sin errores de consola; queda un aviso ajeno al audio del puerto de mensajería VS/Unity 56454. No se ha validado un ejecutable standalone.
+- Coplay: instalado y registrado en Codex como unity-coplay. Servidor HTTP activo en http://127.0.0.1:8091/mcp. Verificados por MCP el proyecto, el estado del editor, la escena activa y la consola. Los puertos 8080 y 8090 están ocupados por Wwise.
 
-La integración Wwise Unity NO está instalada todavía. No hay audio operativo
-en Unity por el solo hecho de copiar los bancos. Hace falta instalar la
-integración 2024.1.17 desde Audiokinetic Launcher, configurar inicialización,
-listener, registro del jugador y carga de Init/TP1_Unity, y probar reproducción.
-ForestExplorer tiene las llamadas por reflexión preparadas; deben verificarse
-contra las firmas de la integración instalada. El HUD informa cuando falta.
+El aspecto es una reinterpretación estilizada de la referencia; no alcanza su nivel fotorrealista.
 
-MAPEO
-DistanceToRiver: 0–100, distancia aproximada a la orilla del cauce.
-Health: 0–100, inicio 100; H alterna 100/10. Gemidos: 0 < Health < 15.
-Cansancio_Jugador: 0–100, inicio explícito 0; aumenta al correr y baja al descansar.
-Footstep_Type: Grass fuera del sendero, Gravel en sendero/cueva, Water en vado.
-Recinto: Exterior/Cueva al entrar o salir del túnel.
-Play_Footsteps se dispara al empezar a moverse y Stop_Footsteps al detenerse.
-El proyecto Wwise administra la cadencia continua, no se dispara por pisada.
+Para volver a configurar audio tras cambios de escena: menú TP1 > Configurar Wwise. El constructor del bosque también conserva la integración.
 
-DIRECCIÓN VISUAL
-Bosque patagónico húmedo con vegetación natural estilizada.
-Oliva #3B542D, hierba #9FA95D, granito #626A64, madera #493B2C,
-agua #173F40, atmósfera #A1B6B1, acento de señalética #C2A56C.
-Sol de tarde cálido, ambiente frío y niebla distante; tonemapping ACES.
+AJUSTE DE MESHES Y AUDIO:
+159 meshes de suelo/sendero adaptados al relieve; vegetación asentada y camino despejado. Columna retirada del paso, arco alineado a 45 grados y base nivelada; entrada de cueva despejada. Respaldo: BosqueSonoro_AntesAjuste.unity.
+Río: curva Volume de DistanceToRiver corregida en el proyecto Wwise, bancos regenerados. El evento Play_Amb_Bosque ya no reproduce River además del evento dedicado. Cambio de recinto detiene los ambientes exteriores al entrar a la cueva.
+Mediciones de salida aislada: distancia 0 m RMS 662.68; 11.68 m RMS 56.38 (unos -21.4 dB); 31.18 m RMS 0. Capturas en Verificacion/Rio-*.wav.
+Comprobación de eventos: exterior Play_Amb_Bosque + Play_Amb_Rio; interior sólo Play_Amb_Cueva. AudioReady=True. Prueba de colisiones del centro del sendero y corrección de obstáculos; no equivale a recorrer todas las zonas fuera del camino.
 
-VERIFICACIÓN REALIZADA
-Proyecto creado por Unity CLI; generación de escena ejecutada en el editor;
-guardado de BosqueSonoro.unity; cero errores actuales de compilación tras
-corregir una llamada de cámara URP. Banco Wwise generado y archivos comprobados.
-La primera captura agotó 30 segundos y la segunda 90; las operaciones del editor
-también dejaron de responder. Editor.log informa timeouts de hubIPCService.
-El control visual de Audiokinetic Launcher también falló.
-NO se verificó todavía el aspecto, rendimiento, Play mode ni un build de Windows.
+REVISION DE TODOS LOS SONIDOS Y PISOS:
+- Los pasos consultan por raycast el collider bajo los pies: Grass en terreno, Gravel en sendero/ruinas/cueva y Water dentro del cauce si el piso está sumergido. Se actualiza el switch antes de iniciar los pasos. Una superficie elevada sobre el agua permanece seca.
+- Se eliminó la mezcla automática de salpicaduras en pasto/piedra cerca del río: las capas de agua de esos blends quedan silenciadas. El switch Water conserva sus muestras de agua.
+- Ranas y ardillas quedan asociadas a la orilla, con atenuación hasta silencio a 25 m. Las grabaciones de ardillas incluyen ambiente de agua. Cuervos y viento corresponden al exterior del bosque. Fauna en bucles con pausas.
+- En cueva: sólo ambiente de goteo/piedras; reverb habilitada por Recinto. Al salir se detiene la cueva y se silencia su bus de reverb.
+- Gemidos: sólo salud crítica (0 < Health < 15); respiración intensa por cansancio; latidos inaudibles en reposo y crecientes con esfuerzo.
+- Prueba real de movimiento: Play_Footsteps activo al caminar y detenido al soltar la tecla. Grounded=True.
+- Switches nativos consultados con AK_Success: Grass, Gravel, Water y Gravel en cueva; todas las IDs coinciden.
+- Capturas aisladas (RMS PCM16): pasto 1899.55, piedra 634.96, agua 931.57, cueva 739.11; sano 0.23 (cola residual previa), herido 242.51, descansado 0, agotado 2517.32.
+- Profiler por zona: río -101 dB y ranas -96 dB lejos; en cueva sólo Play_Amb_Cueva y bus de reverb a 0 dB con efecto activo; exterior bus a -96 dB.
+Evidencias: Verificacion/Superficies-audio.txt, Movimiento-pasos.txt, Ambientes-por-zona.json, Prueba-*.wav. El muestreo Voces-por-superficie.json incluye intervalos de transición entre casos; para aislamiento usar las capturas WAV.
 
-SIGUIENTE PASO
-Recuperar el escritorio/editor, inspeccionar la escena desde bosque, río y cueva,
-corregir cualquier problema visual, integrar Wwise y validar audio/controles.
+DIRECCION VISUAL DE OTOÑO — VERSION ACTUAL:
+Río: 6 dB menos junto a la orilla y curva más corta: -48 dB adicionales a 10 m, -72 dB a 14 m y -96 dB desde 18 m. La captura a 11.68 m mide RMS 1.269 frente a 331.172 en la orilla; a 31.18 m, RMS 0. Esta curva reemplaza las mediciones anteriores.
+Escena: 63 árboles distribuidos con cuatro modelos nuevos (abedul, cedro, roble y árbol seco). Los pinos repetidos anteriores quedan desactivados. Meshy: 60 créditos adicionales, prompts e IDs en Meshy-Arboleda.json.
+Suelo: shader de musgo/tierra con variación a dos escalas; piedra meteorizada, agua menos brillante, 4340 briznas en manchas y menos helechos/arbustos. Columnas al 68% para abrir las vistas. Luz cálida y niebla fría de fondo.
+Respaldo de escena/materiales/shaders anterior: Respaldos/AntesDireccionVisual. Menú TP1 > Construir bosque sonoro conserva la nueva dirección.
+Validación: cuatro shaders compilados sin mensajes; 390 renderers activos; capturas desde entrada, cruce y cueva. Wwise probado en Play. No se generó un build standalone ni se midieron FPS en hardware objetivo.
+
+CUEVA AMPLIADA:
+Entrada conservada; cámara extendida hacia el fondo. Foyer desde z=16.5; recinto sonoro desde z=18 hasta 43.5. Cámara principal hasta 14 m de ancho y 7.5 m de altura libre; tramo sonoro de 25.5 m.
+Nueva bóveda cerrada, terreno excavado, piso transitable y sendero central. Rocas laterales, estalagmitas, estalactitas unidas al techo, calcita, pequeño charco decorativo y faroles cálidos con acentos de luz fría.
+Meshy: tres modelos nuevos, 45 créditos; IDs/prompts en Meshy-Cueva.json.
+Respaldo anterior: Assets/TP1/Scenes/BosqueSonoro_AntesCueva.unity. El constructor conserva la ampliación.
+Validación: cápsula del personaje sin obstáculos en el eje central entre z=18 y z=39.5; consultas en Play en entrada, cámara, lateral, fondo y salida, AudioReady=True y switches AK_Success. Interior sólo Play_Amb_Cueva; exterior bosque+río. Capturas Vista-CuevaEntrada.png, Vista-CuevaInterior.png y Vista-CuevaMineral.png.
+El charco queda parcialmente ocupado por calcita con colisión: los pasos sólo cambian a Water cuando se alcanza su superficie libre; pisar la roca conserva Gravel. No se declara probado cada rincón fuera del sendero ni un build standalone.

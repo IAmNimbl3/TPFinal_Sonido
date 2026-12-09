@@ -206,7 +206,7 @@
 				</AcousticTexture>
 			</AcousticTextures>
 		</SoundBank>
-		<SoundBank Id="1918721448" Type="User" Language="SFX" Hash="{19CACBD5-4F92-B97C-EE6B-60F5CBABCD46}">
+		<SoundBank Id="1918721448" Type="User" Language="SFX" Hash="{080F684B-9279-CA71-83D4-32ACADA8E691}">
 			<ShortName>TP1_Unity</ShortName>
 			<Path>TP1_Unity.bnk</Path>
 			<Media>
@@ -545,7 +545,7 @@
 				</Custom>
 			</Plugins>
 			<Events>
-				<Event Id="1002588318" Name="Play_Amb_Bosque" DurationType="Infinite">
+				<Event Id="1002588318" Name="Play_Amb_Bosque">
 					<MediaRefs>
 						<MediaRef Id="9478094"/>
 						<MediaRef Id="38687184"/>
@@ -554,6 +554,7 @@
 						<MediaRef Id="96085546"/>
 						<MediaRef Id="101319011"/>
 						<MediaRef Id="169578347"/>
+						<MediaRef Id="268292605"/>
 						<MediaRef Id="275453558"/>
 						<MediaRef Id="299234432"/>
 						<MediaRef Id="329051993"/>
@@ -586,8 +587,10 @@
 						<MediaRef Id="982412026"/>
 						<MediaRef Id="987053379"/>
 						<MediaRef Id="1016437004"/>
+						<MediaRef Id="1024192534"/>
 						<MediaRef Id="1049464813"/>
 						<MediaRef Id="1053483067"/>
+						<MediaRef Id="1073420255"/>
 					</MediaRefs>
 					<PluginRefs>
 						<Custom>
@@ -595,7 +598,7 @@
 						</Custom>
 					</PluginRefs>
 				</Event>
-				<Event Id="1165316841" Name="Play_Amb_Cueva" DurationType="Infinite">
+				<Event Id="1165316841" Name="Play_Amb_Cueva">
 					<MediaRefs>
 						<MediaRef Id="965085736"/>
 						<MediaRef Id="968639553"/>
@@ -604,14 +607,14 @@
 						<AuxBusRef Id="2867456295" Name="Aux_Reverb_Cueva"/>
 					</AuxBusRefs>
 				</Event>
-				<Event Id="1666527425" Name="Play_Amb_Rio" DurationType="OneShot" DurationMin="69.267685" DurationMax="69.267685">
+				<Event Id="1666527425" Name="Play_Amb_Rio">
 					<MediaRefs>
 						<MediaRef Id="268292605"/>
 						<MediaRef Id="1024192534"/>
 						<MediaRef Id="1073420255"/>
 					</MediaRefs>
 				</Event>
-				<Event Id="3854155799" Name="Play_Footsteps" DurationType="Infinite">
+				<Event Id="3854155799" Name="Play_Footsteps">
 					<AuxBusRefs>
 						<AuxBusRef Id="399364303" Name="Aux_Reverb_PasosCueva"/>
 					</AuxBusRefs>
@@ -706,12 +709,12 @@
 						</SwitchContainer>
 					</SwitchContainers>
 				</Event>
-				<Event Id="1807691164" Name="Play_HurtMoan" DurationType="Infinite">
+				<Event Id="1807691164" Name="Play_HurtMoan">
 					<MediaRefs>
 						<MediaRef Id="446029919"/>
 					</MediaRefs>
 				</Event>
-				<Event Id="3484932502" Name="Play_Jugador_Cansancio" DurationType="Infinite">
+				<Event Id="3484932502" Name="Play_Jugador_Cansancio">
 					<MediaRefs>
 						<MediaRef Id="268127892"/>
 						<MediaRef Id="734573565"/>
@@ -720,22 +723,22 @@
 						<AuxBusRef Id="2867456295" Name="Aux_Reverb_Cueva"/>
 					</AuxBusRefs>
 				</Event>
-				<Event Id="3391162429" Name="Set_Recinto_Cueva" DurationType="OneShot" DurationMin="0" DurationMax="0">
+				<Event Id="3391162429" Name="Set_Recinto_Cueva">
 					<ActionSetState>
 						<ActionSetStateEntry GroupId="243029935" Id="2274601469" Name="Cueva"/>
 					</ActionSetState>
 				</Event>
-				<Event Id="2332336147" Name="Set_Recinto_Exterior" DurationType="OneShot" DurationMin="0" DurationMax="0">
+				<Event Id="2332336147" Name="Set_Recinto_Exterior">
 					<ActionSetState>
 						<ActionSetStateEntry GroupId="243029935" Id="2213992659" Name="Exterior"/>
 					</ActionSetState>
 				</Event>
-				<Event Id="3051728824" Name="Stop_Amb_Bosque" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
-				<Event Id="2739742427" Name="Stop_Amb_Cueva" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
-				<Event Id="1133667763" Name="Stop_Amb_Rio" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
-				<Event Id="2963349357" Name="Stop_Footsteps" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
-				<Event Id="2822004294" Name="Stop_HurtMoan" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
-				<Event Id="3277236340" Name="Stop_Jugador_Cansancio" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="3051728824" Name="Stop_Amb_Bosque"/>
+				<Event Id="2739742427" Name="Stop_Amb_Cueva"/>
+				<Event Id="1133667763" Name="Stop_Amb_Rio"/>
+				<Event Id="2963349357" Name="Stop_Footsteps"/>
+				<Event Id="2822004294" Name="Stop_HurtMoan"/>
+				<Event Id="3277236340" Name="Stop_Jugador_Cansancio"/>
 			</Events>
 			<GameParameters>
 				<GameParameter Id="3124931783" Name="Cansancio_Jugador"/>
@@ -763,5 +766,5 @@
 			</SwitchGroups>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{B35D2909-BC51-0F9E-86DE-F52BE17A50F8}</FileHash>
+	<FileHash>{9FEE75A7-F9A4-83DE-1C8B-E12D0144728D}</FileHash>
 </SoundBanksInfo>

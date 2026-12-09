@@ -3,7 +3,7 @@
   <CopySoundBanksAsPreBuildStep>false</CopySoundBanksAsPreBuildStep>
   <GenerateSoundBanksAsPreBuildStep>false</GenerateSoundBanksAsPreBuildStep>
   <SoundbankPath>Wwise</SoundbankPath>
-  <GeneratedSoundbanksPath>F:/Sonido/TP1-Sonido/GeneratedSoundBanks</GeneratedSoundbanksPath>
+  <GeneratedSoundbanksPath>F:/Estudio/UADE/Música y Sonido para Videojuegos/TP1/GeneratedSoundBanks</GeneratedSoundbanksPath>
   <CreatedPicker>true</CreatedPicker>
   <CreateWwiseGlobal>true</CreateWwiseGlobal>
   <CreateWwiseListener>true</CreateWwiseListener>
@@ -11,8 +11,8 @@
   <LoadSoundEngineInEditMode>false</LoadSoundEngineInEditMode>
   <ShowMissingRigidBodyWarning>true</ShowMissingRigidBodyWarning>
   <ShowSpatialAudioWarningMsg>true</ShowSpatialAudioWarningMsg>
-  <WwiseInstallationPathWindows>C:/Audiokinetic/Wwise_2024.1.17.9170/Authoring/x64/Release/bin/Wwise.exe</WwiseInstallationPathWindows>
-  <WwiseProjectPath>F:/Sonido/TP1-Sonido/TP1.wproj</WwiseProjectPath>
+  <WwiseInstallationPathWindows>E:/Wwise/Wwise_2024.1.17.9170/Authoring/x64/Release/bin/Wwise.exe</WwiseInstallationPathWindows>
+  <WwiseProjectPath>F:/Estudio/UADE/Música y Sonido para Videojuegos/TP1/TP1.wproj</WwiseProjectPath>
   <UseWaapi>true</UseWaapi>
   <WaapiPort>8080</WaapiPort>
   <WaapiIP>127.0.0.1</WaapiIP>

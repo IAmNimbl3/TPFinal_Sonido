@@ -28,11 +28,11 @@
    "UseSoundBankNames": "true",
    "AllowExceedingMaxSize": "false",
    "MaxAttenuationInfo": "false",
-   "EstimatedDurationInfo": "true",
+   "EstimatedDurationInfo": "false",
    "PrintObjectGuid": "false",
    "PrintObjectPath": "false",
    "PrintObjectColor": "true"
   },
-  "FileHash": "{1278F193-1CBC-143C-2B20-3DAA05ECCC2B}"
+  "FileHash": "{3AC7175A-5A82-7E00-CCC5-24C983CEC7C4}"
  }
 }

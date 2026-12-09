@@ -24,10 +24,10 @@
 		<UseSoundBankNames>true</UseSoundBankNames>
 		<AllowExceedingMaxSize>false</AllowExceedingMaxSize>
 		<MaxAttenuationInfo>false</MaxAttenuationInfo>
-		<EstimatedDurationInfo>true</EstimatedDurationInfo>
+		<EstimatedDurationInfo>false</EstimatedDurationInfo>
 		<PrintObjectGuid>false</PrintObjectGuid>
 		<PrintObjectPath>false</PrintObjectPath>
 		<PrintObjectColor>true</PrintObjectColor>
 	</Settings>
-	<FileHash>{B16D2719-D2DC-E37D-0E66-7D03C6269BBF}</FileHash>
+	<FileHash>{431F787F-A54C-1B70-4FD5-812CA12B4501}</FileHash>
 </PlatformInfo>

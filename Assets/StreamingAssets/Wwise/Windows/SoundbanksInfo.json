@@ -634,7 +634,7 @@
     "Id": "1918721448",
     "Type": "User",
     "Language": "SFX",
-    "Hash": "{19CACBD5-4F92-B97C-EE6B-60F5CBABCD46}",
+    "Hash": "{080F684B-9279-CA71-83D4-32ACADA8E691}",
     "ShortName": "TP1_Unity",
     "Path": "TP1_Unity.bnk",
     "Media": [
@@ -1309,7 +1309,6 @@
      {
       "Id": "1002588318",
       "Name": "Play_Amb_Bosque",
-      "DurationType": "Infinite",
       "MediaRefs": [
        {
         "Id": "9478094"
@@ -1331,6 +1330,9 @@
        },
        {
         "Id": "169578347"
+       },
+       {
+        "Id": "268292605"
        },
        {
         "Id": "275453558"
@@ -1429,10 +1431,16 @@
         "Id": "1016437004"
        },
        {
+        "Id": "1024192534"
+       },
+       {
         "Id": "1049464813"
        },
        {
         "Id": "1053483067"
+       },
+       {
+        "Id": "1073420255"
        }
       ],
       "PluginRefs": {
@@ -1446,7 +1454,6 @@
      {
       "Id": "1165316841",
       "Name": "Play_Amb_Cueva",
-      "DurationType": "Infinite",
       "MediaRefs": [
        {
         "Id": "965085736"
@@ -1465,9 +1472,6 @@
      {
       "Id": "1666527425",
       "Name": "Play_Amb_Rio",
-      "DurationType": "OneShot",
-      "DurationMin": "69.267685",
-      "DurationMax": "69.267685",
       "MediaRefs": [
        {
         "Id": "268292605"
@@ -1483,7 +1487,6 @@
      {
       "Id": "3854155799",
       "Name": "Play_Footsteps",
-      "DurationType": "Infinite",
       "AuxBusRefs": [
        {
         "Id": "399364303",
@@ -1714,7 +1717,6 @@
      {
       "Id": "1807691164",
       "Name": "Play_HurtMoan",
-      "DurationType": "Infinite",
       "MediaRefs": [
        {
         "Id": "446029919"
@@ -1724,7 +1726,6 @@
      {
       "Id": "3484932502",
       "Name": "Play_Jugador_Cansancio",
-      "DurationType": "Infinite",
       "MediaRefs": [
        {
         "Id": "268127892"
@@ -1743,9 +1744,6 @@
      {
       "Id": "3391162429",
       "Name": "Set_Recinto_Cueva",
-      "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0",
       "ActionSetState": [
        {
         "GroupId": "243029935",
@@ -1757,9 +1755,6 @@
      {
       "Id": "2332336147",
       "Name": "Set_Recinto_Exterior",
-      "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0",
       "ActionSetState": [
        {
         "GroupId": "243029935",
@@ -1770,45 +1765,27 @@
      },
      {
       "Id": "3051728824",
-      "Name": "Stop_Amb_Bosque",
-      "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "Name": "Stop_Amb_Bosque"
      },
      {
       "Id": "2739742427",
-      "Name": "Stop_Amb_Cueva",
-      "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "Name": "Stop_Amb_Cueva"
      },
      {
       "Id": "1133667763",
-      "Name": "Stop_Amb_Rio",
-      "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "Name": "Stop_Amb_Rio"
      },
      {
       "Id": "2963349357",
-      "Name": "Stop_Footsteps",
-      "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "Name": "Stop_Footsteps"
      },
      {
       "Id": "2822004294",
-      "Name": "Stop_HurtMoan",
-      "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "Name": "Stop_HurtMoan"
      },
      {
       "Id": "3277236340",
-      "Name": "Stop_Jugador_Cansancio",
-      "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
+      "Name": "Stop_Jugador_Cansancio"
      }
     ],
     "GameParameters": [
@@ -1871,6 +1848,6 @@
     ]
    }
   ],
-  "FileHash": "{8E643E9B-9A86-E30C-45E4-CC43F1EE1FAA}"
+  "FileHash": "{061478C9-C942-8E27-08D8-EF9B587B0B64}"
  }
 }

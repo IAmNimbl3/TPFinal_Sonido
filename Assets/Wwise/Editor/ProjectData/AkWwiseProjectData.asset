@@ -365,10 +365,10 @@ MonoBehaviour:
     ParentPath: SoundBanks\Default Work Unit
     guid: e71362295a411445bf99e1b86c296202
     GuidInternal: 
-    m_lastTime: -8584052014749634387
+    m_lastTime: -8584047805790479405
     List:
     - name: TP1_Unity
-      guid: 370e9cb6bead894a927eb92c00487a56
+      guid: 56705a918ea2d342ac24b66791b133d5
       id: 1918721448
       PathAndIcons:
       - ElementName: SoundBanks
@@ -379,7 +379,7 @@ MonoBehaviour:
         guid: e71362295a411445bf99e1b86c296202
       - ElementName: TP1_Unity
         ObjectType: 7
-        guid: 370e9cb6bead894a927eb92c00487a56
+        guid: 56705a918ea2d342ac24b66791b133d5
       Path: SoundBanks\Default Work Unit\TP1_Unity
   EventWwu:
   - PhysicalPath: Events\Default Work Unit.wwu
@@ -658,7 +658,7 @@ MonoBehaviour:
     ParentPath: Game Parameters\Default Work Unit
     guid: fdcc0b21c154bb44a337a5d477c9f5f1
     GuidInternal: 
-    m_lastTime: -8584100379202471736
+    m_lastTime: -8584047725743313803
     List:
     - name: DistanceToRiver
       guid: fe726406835dfc43bd6e5f83b7032159
@@ -688,6 +688,20 @@ MonoBehaviour:
         ObjectType: 13
         guid: b6a40e3dd0766c44a576e859866ee4bf
       Path: Game Parameters\Default Work Unit\Health
+    - name: Velocidad_Jugador
+      guid: 173b7adaf922814193841aaf582b1cd6
+      id: 2392476035
+      PathAndIcons:
+      - ElementName: Game Parameters
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: fdcc0b21c154bb44a337a5d477c9f5f1
+      - ElementName: Velocidad_Jugador
+        ObjectType: 13
+        guid: 173b7adaf922814193841aaf582b1cd6
+      Path: Game Parameters\Default Work Unit\Velocidad_Jugador
   - PhysicalPath: Game Parameters\Factory Soundseed Air Game Syncs.wwu
     PathAndIcons:
     - ElementName: Game Parameters
@@ -973,7 +987,7 @@ MonoBehaviour:
     ParentPath: Switches\Default Work Unit
     guid: 3a20dca4dc107a4aba9f34ce3aa47955
     GuidInternal: 
-    m_lastTime: -8584100432460112989
+    m_lastTime: -8584100393116427215
     List:
     - name: Footstep_Type
       guid: 45086c0ce804fd4fa785953b7964b575

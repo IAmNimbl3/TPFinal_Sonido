@@ -32,6 +32,7 @@ State	ID	Name	State Group			Notes
 	2274601469	Cueva	Recinto			
 
 Game Parameter	ID	Name			Wwise Object Path	Notes
+	2392476035	Velocidad_Jugador			\Default Work Unit\Velocidad_Jugador	Velocidad horizontal del jugador en m/s (Unity). Caminar 3.1, correr 5.7.
 	3124931783	Cansancio_Jugador			\WU_Recinto_Gameplay\Cansancio_Jugador	
 	3677180323	Health			\Default Work Unit\Health	Vida 0-100. 100 inicial; 15 o mas: sano; 0<Health<15: herido; 0: muerto. Independiente de DistanceToRiver y Cansancio_Jugador.
 	3727917063	DistanceToRiver			\Default Work Unit\DistanceToRiver	

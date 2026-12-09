@@ -5204,7 +5204,7 @@ Transform:
   m_GameObject: {fileID: 56968825}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.9, y: 1.1, z: 0}
+  m_LocalPosition: {x: -1.15, y: 1.1, z: 0}
   m_LocalScale: {x: 0.14, y: 2.2, z: 0.14}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -15978,7 +15978,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 1.75, z: 0}
-  m_LocalScale: {x: 2.5, y: 1.05, z: 0.12}
+  m_LocalScale: {x: 3, y: 1.05, z: 0.12}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1495289410}
@@ -20971,17 +20971,17 @@ Light:
   m_Enabled: 0
   serializedVersion: 12
   m_Type: 0
-  m_Color: {r: 0.8745098, g: 0.9019608, b: 0.83137256, a: 1}
-  m_Intensity: 5
-  m_Range: 25
-  m_SpotAngle: 65
-  m_InnerSpotAngle: 35
+  m_Color: {r: 1, g: 0.93, b: 0.8, a: 1}
+  m_Intensity: 45
+  m_Range: 32
+  m_SpotAngle: 52
+  m_InnerSpotAngle: 22
   m_CookieSize2D: {x: 0.5, y: 0.5}
   m_Shadows:
     m_Type: 2
     m_Resolution: -1
     m_CustomResolution: -1
-    m_Strength: 1
+    m_Strength: 0.9
     m_Bias: 0.05
     m_NormalBias: 0.4
     m_NearPlane: 0.2
@@ -27631,7 +27631,7 @@ Transform:
   m_GameObject: {fileID: 334167982}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1.62, z: -0.07}
+  m_LocalPosition: {x: 0, y: 1.5697731, z: -0.11}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -27647,7 +27647,7 @@ TextMesh:
   m_GameObject: {fileID: 334167982}
   m_Text: "03  /  INTERIOR\nF \xB7 encender linterna"
   m_OffsetZ: 0
-  m_CharacterSize: 0.038
+  m_CharacterSize: 0.03305076
   m_LineSpacing: 1
   m_Anchor: 4
   m_Alignment: 1
@@ -27684,7 +27684,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 10100, guid: 0000000000000000e000000000000000, type: 0}
+  - {fileID: 2100000, guid: f355f9ae7f989a347ba271f2e1056614, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -32232,7 +32232,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 1.75, z: 0}
-  m_LocalScale: {x: 2.5, y: 1.05, z: 0.12}
+  m_LocalScale: {x: 3, y: 1.05, z: 0.12}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1957883567}
@@ -54354,7 +54354,7 @@ Transform:
   m_GameObject: {fileID: 622406138}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.9, y: 1.1, z: 0}
+  m_LocalPosition: {x: -1.15, y: 1.1, z: 0}
   m_LocalScale: {x: 0.14, y: 2.2, z: 0.14}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -72125,7 +72125,7 @@ Transform:
   m_GameObject: {fileID: 767880142}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.9, y: 1.1, z: 0}
+  m_LocalPosition: {x: 1.15, y: 1.1, z: 0}
   m_LocalScale: {x: 0.14, y: 2.2, z: 0.14}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -92564,7 +92564,7 @@ Transform:
   m_GameObject: {fileID: 947870099}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.9, y: 1.1, z: 0}
+  m_LocalPosition: {x: -1.15, y: 1.1, z: 0}
   m_LocalScale: {x: 0.14, y: 2.2, z: 0.14}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -95381,7 +95381,7 @@ Transform:
   m_GameObject: {fileID: 979757420}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1.62, z: -0.07}
+  m_LocalPosition: {x: 0, y: 1.5641739, z: -0.11}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -95397,7 +95397,7 @@ TextMesh:
   m_GameObject: {fileID: 979757420}
   m_Text: "RESERVA DEL ECO\n01  BOSQUE  /  02  R\xCDO  /  03  CUEVA"
   m_OffsetZ: 0
-  m_CharacterSize: 0.038
+  m_CharacterSize: 0.023159783
   m_LineSpacing: 1
   m_Anchor: 4
   m_Alignment: 1
@@ -95434,7 +95434,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 10100, guid: 0000000000000000e000000000000000, type: 0}
+  - {fileID: 2100000, guid: f355f9ae7f989a347ba271f2e1056614, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -95556,6 +95556,7 @@ MonoBehaviour:
   enclosure: Exterior
   riverDistance: 0
   paused: 0
+  desertFadeX: {x: -35, y: -60}
 --- !u!143 &980066434
 CharacterController:
   m_ObjectHideFlags: 0
@@ -119724,7 +119725,7 @@ Transform:
   m_GameObject: {fileID: 1276257968}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.9, y: 1.1, z: 0}
+  m_LocalPosition: {x: 1.15, y: 1.1, z: 0}
   m_LocalScale: {x: 0.14, y: 2.2, z: 0.14}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -122537,7 +122538,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 1.75, z: 0}
-  m_LocalScale: {x: 2.5, y: 1.05, z: 0.12}
+  m_LocalScale: {x: 3, y: 1.05, z: 0.12}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 612726630}
@@ -123495,7 +123496,7 @@ Transform:
   m_GameObject: {fileID: 1336938762}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1.62, z: -0.07}
+  m_LocalPosition: {x: 0, y: 1.5268097, z: -0.11}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -123511,7 +123512,7 @@ TextMesh:
   m_GameObject: {fileID: 1336938762}
   m_Text: "02  /  AGUA POCO PROFUNDA\nCruzar hacia la cueva \u2192"
   m_OffsetZ: 0
-  m_CharacterSize: 0.038
+  m_CharacterSize: 0.02712859
   m_LineSpacing: 1
   m_Anchor: 4
   m_Alignment: 1
@@ -123548,7 +123549,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 10100, guid: 0000000000000000e000000000000000, type: 0}
+  - {fileID: 2100000, guid: f355f9ae7f989a347ba271f2e1056614, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -140348,8 +140349,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1495289409}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 27, y: 2.3669152, z: 39}
+  m_LocalRotation: {x: -0, y: 0.27982903, z: -0, w: 0.96004987}
+  m_LocalPosition: {x: 31.2, y: 2.3374543, z: 27.2}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -151146,7 +151147,7 @@ Transform:
   m_GameObject: {fileID: 1632288242}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.9, y: 1.1, z: 0}
+  m_LocalPosition: {x: 1.15, y: 1.1, z: 0}
   m_LocalScale: {x: 0.14, y: 2.2, z: 0.14}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -163817,7 +163818,7 @@ Transform:
   m_GameObject: {fileID: 1730117430}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1.98, z: -0.07}
+  m_LocalPosition: {x: 0, y: 1.944267, z: -0.11}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -163833,7 +163834,7 @@ TextMesh:
   m_GameObject: {fileID: 1730117430}
   m_Text: BOSQUE SONORO
   m_OffsetZ: 0
-  m_CharacterSize: 0.075
+  m_CharacterSize: 0.044636674
   m_LineSpacing: 1
   m_Anchor: 4
   m_Alignment: 1
@@ -163870,7 +163871,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 10100, guid: 0000000000000000e000000000000000, type: 0}
+  - {fileID: 2100000, guid: f355f9ae7f989a347ba271f2e1056614, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -185068,7 +185069,7 @@ Transform:
   m_GameObject: {fileID: 1979941203}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1.4, z: -0.06}
+  m_LocalPosition: {x: 0, y: 1.4, z: -0.075}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -185084,7 +185085,7 @@ TextMesh:
   m_GameObject: {fileID: 1979941203}
   m_Text: "CA\xD1\xD3N DEL OCASO\n\u2190 Paso de arenisca"
   m_OffsetZ: 0
-  m_CharacterSize: 0.035
+  m_CharacterSize: 0.033147752
   m_LineSpacing: 1
   m_Anchor: 4
   m_Alignment: 1
@@ -185121,7 +185122,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 10100, guid: 0000000000000000e000000000000000, type: 0}
+  - {fileID: 2100000, guid: f355f9ae7f989a347ba271f2e1056614, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -192868,7 +192869,7 @@ Transform:
   m_GameObject: {fileID: 2065793059}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1.98, z: -0.07}
+  m_LocalPosition: {x: 0, y: 1.9730595, z: -0.11}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -192884,7 +192885,7 @@ TextMesh:
   m_GameObject: {fileID: 2065793059}
   m_Text: "VADO DEL R\xCDO"
   m_OffsetZ: 0
-  m_CharacterSize: 0.075
+  m_CharacterSize: 0.055088256
   m_LineSpacing: 1
   m_Anchor: 4
   m_Alignment: 1
@@ -192921,7 +192922,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 10100, guid: 0000000000000000e000000000000000, type: 0}
+  - {fileID: 2100000, guid: f355f9ae7f989a347ba271f2e1056614, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -196981,7 +196982,7 @@ Transform:
   m_GameObject: {fileID: 2121291454}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1.98, z: -0.07}
+  m_LocalPosition: {x: 0, y: 2.0160232, z: -0.11}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -196997,7 +196998,7 @@ TextMesh:
   m_GameObject: {fileID: 2121291454}
   m_Text: CUEVA DEL ECO
   m_OffsetZ: 0
-  m_CharacterSize: 0.075
+  m_CharacterSize: 0.043070495
   m_LineSpacing: 1
   m_Anchor: 4
   m_Alignment: 1
@@ -197034,7 +197035,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 10100, guid: 0000000000000000e000000000000000, type: 0}
+  - {fileID: 2100000, guid: f355f9ae7f989a347ba271f2e1056614, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0

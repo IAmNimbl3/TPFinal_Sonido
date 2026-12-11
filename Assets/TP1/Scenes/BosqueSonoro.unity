@@ -95503,6 +95503,7 @@ GameObject:
   - component: {fileID: 980066433}
   - component: {fileID: 980066435}
   - component: {fileID: 980066436}
+  - component: {fileID: 980066437}
   m_Layer: 0
   m_Name: Explorador
   m_TagString: Untagged
@@ -95631,6 +95632,24 @@ MonoBehaviour:
   - {fileID: 1659750932}
   outdoorOnly:
   - {fileID: 1453831971}
+--- !u!114 &980066437
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 980066431}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9bc3531ad9f928b409c41926dac3eed4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TP1.MusicaInteractiva
+  toggleKey: 27
+  idleIntensity: 10
+  walkIntensity: 65
+  runIntensity: 100
+  riseRate: 14
+  fallRate: 5
 --- !u!1 &980092406
 GameObject:
   m_ObjectHideFlags: 0

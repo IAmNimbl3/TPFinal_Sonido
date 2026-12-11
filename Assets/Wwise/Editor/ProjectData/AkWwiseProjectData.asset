@@ -24,7 +24,7 @@ MonoBehaviour:
     ParentPath: Virtual Acoustics\Default Work Unit
     guid: e01386069a5185438018a24ad3e32c00
     GuidInternal: 
-    m_lastTime: -8584101357229759649
+    m_lastTime: -8584046079465728665
     List: []
   - PhysicalPath: Virtual Acoustics\Factory Acoustic Textures.wwu
     PathAndIcons:
@@ -37,7 +37,7 @@ MonoBehaviour:
     ParentPath: Virtual Acoustics\Factory Acoustic Textures
     guid: 6b663d46a83ca54f8b4a5fef12b883f6
     GuidInternal: 
-    m_lastTime: -8584101357229754643
+    m_lastTime: -8584046079465295374
     List:
     - name: Acoustic_Banner
       guid: f2532d2fccda8e408b8898b1b52a26d6
@@ -303,7 +303,7 @@ MonoBehaviour:
     ParentPath: Master-Mixer Hierarchy\Default Work Unit
     guid: 18dc112d772dec4297054eed3d0e5b4c
     GuidInternal: 
-    m_lastTime: -8584100329424474204
+    m_lastTime: -8584046079357624857
     List:
     - name: Aux_Reverb_Cueva
       guid: d79168eeb470a94fb94765e71679e09e
@@ -353,6 +353,23 @@ MonoBehaviour:
         ObjectType: 2
         guid: d8a41415a61d2a41a17e75ca0c2149f3
       Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus
+    - name: Musica
+      guid: 2a12298368506c4498bdef405256551d
+      id: 1730564739
+      PathAndIcons:
+      - ElementName: Master-Mixer Hierarchy
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 18dc112d772dec4297054eed3d0e5b4c
+      - ElementName: Master Audio Bus
+        ObjectType: 2
+        guid: d8a41415a61d2a41a17e75ca0c2149f3
+      - ElementName: Musica
+        ObjectType: 2
+        guid: 2a12298368506c4498bdef405256551d
+      Path: Master-Mixer Hierarchy\Default Work Unit\Master Audio Bus\Musica
   BankWwu:
   - PhysicalPath: SoundBanks\Default Work Unit.wwu
     PathAndIcons:
@@ -365,7 +382,7 @@ MonoBehaviour:
     ParentPath: SoundBanks\Default Work Unit
     guid: e71362295a411445bf99e1b86c296202
     GuidInternal: 
-    m_lastTime: -8584047805790479405
+    m_lastTime: -8584046079465116008
     List:
     - name: TP1_Unity
       guid: 56705a918ea2d342ac24b66791b133d5
@@ -393,7 +410,7 @@ MonoBehaviour:
     ParentPath: Events\Default Work Unit
     guid: 9b50be9c78ffbc48b8aa9759ec4c5a1e
     GuidInternal: 
-    m_lastTime: -8584051985147073176
+    m_lastTime: -8584046079464817167
     List:
     - name: Play_Amb_Bosque
       guid: b2205edc4734cd4e84fabb006ee9e1ce
@@ -460,6 +477,23 @@ MonoBehaviour:
         ObjectType: 3
         guid: c082cbc84c717a4d864ef7c847ce25c4
       Path: Events\Default Work Unit\Play_HurtMoan
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Play_Musica
+      guid: 17a81223a6f6cb40adec2af303afac6e
+      id: 4237703276
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 9b50be9c78ffbc48b8aa9759ec4c5a1e
+      - ElementName: Play_Musica
+        ObjectType: 3
+        guid: 17a81223a6f6cb40adec2af303afac6e
+      Path: Events\Default Work Unit\Play_Musica
       maxAttenuation: 0
       maxDuration: -1
       minDuration: -1
@@ -531,6 +565,23 @@ MonoBehaviour:
       maxAttenuation: 0
       maxDuration: -1
       minDuration: -1
+    - name: Stop_Musica
+      guid: cf4c43bac667be4b9fe4515621642034
+      id: 3034517274
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 9b50be9c78ffbc48b8aa9759ec4c5a1e
+      - ElementName: Stop_Musica
+        ObjectType: 3
+        guid: cf4c43bac667be4b9fe4515621642034
+      Path: Events\Default Work Unit\Stop_Musica
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
   - PhysicalPath: Events\WU_Recinto_Gameplay.wwu
     PathAndIcons:
     - ElementName: Events
@@ -542,7 +593,7 @@ MonoBehaviour:
     ParentPath: Events\WU_Recinto_Gameplay
     guid: d8945bb495681648bd63cf2281dc528b
     GuidInternal: 
-    m_lastTime: -8584100384864023994
+    m_lastTime: -8584046079464756561
     List:
     - name: Play_Amb_Cueva
       guid: 8c345b8113c9cf42b051e22addb83109
@@ -658,7 +709,7 @@ MonoBehaviour:
     ParentPath: Game Parameters\Default Work Unit
     guid: fdcc0b21c154bb44a337a5d477c9f5f1
     GuidInternal: 
-    m_lastTime: -8584047725743313803
+    m_lastTime: -8584046079464292771
     List:
     - name: DistanceToRiver
       guid: fe726406835dfc43bd6e5f83b7032159
@@ -688,9 +739,9 @@ MonoBehaviour:
         ObjectType: 13
         guid: b6a40e3dd0766c44a576e859866ee4bf
       Path: Game Parameters\Default Work Unit\Health
-    - name: Velocidad_Jugador
-      guid: 173b7adaf922814193841aaf582b1cd6
-      id: 2392476035
+    - name: Musica_Intensidad
+      guid: a6d42a08ef66704e872b5c04bb915a28
+      id: 89486527
       PathAndIcons:
       - ElementName: Game Parameters
         ObjectType: 5
@@ -698,10 +749,24 @@ MonoBehaviour:
       - ElementName: Default Work Unit
         ObjectType: 12
         guid: fdcc0b21c154bb44a337a5d477c9f5f1
-      - ElementName: Velocidad_Jugador
+      - ElementName: Musica_Intensidad
         ObjectType: 13
-        guid: 173b7adaf922814193841aaf582b1cd6
-      Path: Game Parameters\Default Work Unit\Velocidad_Jugador
+        guid: a6d42a08ef66704e872b5c04bb915a28
+      Path: Game Parameters\Default Work Unit\Musica_Intensidad
+    - name: PlayerSpeed
+      guid: 1d638f8619d5d149906ff5b2ccef1952
+      id: 1493153371
+      PathAndIcons:
+      - ElementName: Game Parameters
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: fdcc0b21c154bb44a337a5d477c9f5f1
+      - ElementName: PlayerSpeed
+        ObjectType: 13
+        guid: 1d638f8619d5d149906ff5b2ccef1952
+      Path: Game Parameters\Default Work Unit\PlayerSpeed
   - PhysicalPath: Game Parameters\Factory Soundseed Air Game Syncs.wwu
     PathAndIcons:
     - ElementName: Game Parameters
@@ -713,7 +778,7 @@ MonoBehaviour:
     ParentPath: Game Parameters\Factory Soundseed Air Game Syncs
     guid: 5577163b42fb8b4598bf96f557afb3b9
     GuidInternal: 
-    m_lastTime: -8584101357231974660
+    m_lastTime: -8584046079464877589
     List:
     - name: SS_Air_Fear
       guid: 59062ef746431c4ea1b1dab46a05101e
@@ -866,7 +931,7 @@ MonoBehaviour:
     ParentPath: Game Parameters\WU_Recinto_Gameplay
     guid: 6f22af2203dd4644a5fb57dec8de0b55
     GuidInternal: 
-    m_lastTime: -8584100384863993993
+    m_lastTime: -8584046079464995439
     List:
     - name: Cansancio_Jugador
       guid: f607849540e47240ae716ab0154f22fa
@@ -894,8 +959,90 @@ MonoBehaviour:
     ParentPath: States\Default Work Unit
     guid: c92ada716106564dbeb2fd511c43527b
     GuidInternal: 
-    m_lastTime: -8584101357229769650
-    List: []
+    m_lastTime: -8584046079464491563
+    List:
+    - name: Zona_Musical
+      guid: 95afc1063b4dae4f8daebac4cd907968
+      id: 2307849700
+      PathAndIcons:
+      - ElementName: States
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: c92ada716106564dbeb2fd511c43527b
+      - ElementName: Zona_Musical
+        ObjectType: 9
+        guid: 95afc1063b4dae4f8daebac4cd907968
+      Path: States\Default Work Unit\Zona_Musical
+      values:
+      - name: Bosque
+        guid: f1c35d75dfc2184dba860180b28f8978
+        id: 1641284458
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: c92ada716106564dbeb2fd511c43527b
+        - ElementName: Zona_Musical
+          ObjectType: 9
+          guid: 95afc1063b4dae4f8daebac4cd907968
+        - ElementName: Bosque
+          ObjectType: 8
+          guid: f1c35d75dfc2184dba860180b28f8978
+      - name: Cueva
+        guid: f2f7fa5e53630d4dbf5c53d8eabd5b0a
+        id: 2274601469
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: c92ada716106564dbeb2fd511c43527b
+        - ElementName: Zona_Musical
+          ObjectType: 9
+          guid: 95afc1063b4dae4f8daebac4cd907968
+        - ElementName: Cueva
+          ObjectType: 8
+          guid: f2f7fa5e53630d4dbf5c53d8eabd5b0a
+      - name: Desierto
+        guid: 6ac00ca584d5ef4daa753e2b65add6b2
+        id: 349474162
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: c92ada716106564dbeb2fd511c43527b
+        - ElementName: Zona_Musical
+          ObjectType: 9
+          guid: 95afc1063b4dae4f8daebac4cd907968
+        - ElementName: Desierto
+          ObjectType: 8
+          guid: 6ac00ca584d5ef4daa753e2b65add6b2
+      - name: None
+        guid: 3fea2dda47fa0044b88dd306e84462ee
+        id: 748895195
+        PathAndIcons:
+        - ElementName: States
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: c92ada716106564dbeb2fd511c43527b
+        - ElementName: Zona_Musical
+          ObjectType: 9
+          guid: 95afc1063b4dae4f8daebac4cd907968
+        - ElementName: None
+          ObjectType: 8
+          guid: 3fea2dda47fa0044b88dd306e84462ee
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
   - PhysicalPath: States\WU_Recinto_Gameplay.wwu
     PathAndIcons:
     - ElementName: States
@@ -907,7 +1054,7 @@ MonoBehaviour:
     ParentPath: States\WU_Recinto_Gameplay
     guid: 3632621ebcb11d488b49657a020a19f9
     GuidInternal: 
-    m_lastTime: -8584100384862003993
+    m_lastTime: -8584046079464563752
     List:
     - name: Recinto
       guid: d51829517fe5b342a82543600d807414
@@ -987,7 +1134,7 @@ MonoBehaviour:
     ParentPath: Switches\Default Work Unit
     guid: 3a20dca4dc107a4aba9f34ce3aa47955
     GuidInternal: 
-    m_lastTime: -8584100393116427215
+    m_lastTime: -8584046079464927642
     List:
     - name: Footstep_Type
       guid: 45086c0ce804fd4fa785953b7964b575
@@ -1052,6 +1199,22 @@ MonoBehaviour:
         - ElementName: Gravel
           ObjectType: 10
           guid: 4e79a06b16fb124baf8547ba7f0b24a0
+      - name: Sand
+        guid: cd6a627310f5c54e8f29d925f605f90e
+        id: 803837735
+        PathAndIcons:
+        - ElementName: Switches
+          ObjectType: 5
+          guid: 00000000000000000000000000000000
+        - ElementName: Default Work Unit
+          ObjectType: 12
+          guid: 3a20dca4dc107a4aba9f34ce3aa47955
+        - ElementName: Footstep_Type
+          ObjectType: 11
+          guid: 45086c0ce804fd4fa785953b7964b575
+        - ElementName: Sand
+          ObjectType: 10
+          guid: cd6a627310f5c54e8f29d925f605f90e
       - name: Water
         guid: 949215d5516af5419a84fee9885a3370
         id: 2654748154
@@ -1083,7 +1246,7 @@ MonoBehaviour:
     ParentPath: Triggers\Default Work Unit
     guid: f5ed93b3463cfd4485f8d1653fc6a7db
     GuidInternal: 
-    m_lastTime: -8584101357229759649
+    m_lastTime: -8584046079465545006
     List: []
   ExpandedFileSystemItemIds: 
   ExpandedWaapiItemIds: 

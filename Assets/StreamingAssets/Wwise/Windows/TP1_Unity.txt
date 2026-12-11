@@ -8,11 +8,13 @@ Event	ID	Name			Wwise Object Path	Notes
 	2739742427	Stop_Amb_Cueva			\WU_Recinto_Gameplay\Stop_Amb_Cueva	
 	2822004294	Stop_HurtMoan			\Default Work Unit\Stop_HurtMoan	
 	2963349357	Stop_Footsteps			\Default Work Unit\Stop_Footsteps	
+	3034517274	Stop_Musica			\Default Work Unit\Stop_Musica	
 	3051728824	Stop_Amb_Bosque			\Default Work Unit\Stop_Amb_Bosque	
 	3277236340	Stop_Jugador_Cansancio			\WU_Recinto_Gameplay\Stop_Jugador_Cansancio	
 	3391162429	Set_Recinto_Cueva			\WU_Recinto_Gameplay\Set_Recinto_Cueva	
 	3484932502	Play_Jugador_Cansancio			\WU_Recinto_Gameplay\Play_Jugador_Cansancio	
 	3854155799	Play_Footsteps			\Default Work Unit\Play_Footsteps	
+	4237703276	Play_Musica			\Default Work Unit\Play_Musica	
 
 Switch Group	ID	Name			Wwise Object Path	Notes
 	2615620554	Footstep_Type			\Default Work Unit\Footstep_Type	
@@ -26,13 +28,19 @@ Switch	ID	Name	Switch Group			Notes
 
 State Group	ID	Name			Wwise Object Path	Notes
 	243029935	Recinto			\WU_Recinto_Gameplay\Recinto	
+	2307849700	Zona_Musical			\Default Work Unit\Zona_Musical	Zona del jugador para la música interactiva. La fija Unity (ForestExplorer).
 
 State	ID	Name	State Group			Notes
 	748895195	None	Recinto			
 	2213992659	Exterior	Recinto			
 	2274601469	Cueva	Recinto			
+	349474162	Desierto	Zona_Musical			
+	748895195	None	Zona_Musical			
+	1641284458	Bosque	Zona_Musical			
+	2274601469	Cueva	Zona_Musical			
 
 Game Parameter	ID	Name			Wwise Object Path	Notes
+	89486527	Musica_Intensidad			\Default Work Unit\Musica_Intensidad	0-100. Sube mientras el jugador explora (camina o corre) y baja cuando se queda quieto. Controla los Leads.
 	1493153371	PlayerSpeed			\Default Work Unit\PlayerSpeed	
 	3124931783	Cansancio_Jugador			\WU_Recinto_Gameplay\Cansancio_Jugador	
 	3677180323	Health			\Default Work Unit\Health	Vida 0-100. 100 inicial; 15 o mas: sano; 0<Health<15: herido; 0: muerto. Independiente de DistanceToRiver y Cansancio_Jugador.
@@ -66,16 +74,21 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	182057280	Sand_04	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\18\{18C66686-F32F-7280-0473-F4D1FF2C2524}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Footsteps_Health\Footsteps_Auto\Footsteps\Sand\Sand_04		41550
 	196179185	FS_Water_03	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\63\{63B0CB6F-144C-45B6-4738-93EE94B43542}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Footsteps_Health\Footsteps_Auto\Footsteps\Grass_Blend\Water\FS_Water_03		23432
 	212297623	FS_Water_05	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\D8\{D88BC579-41E3-AA7B-6F62-E9A78374139D}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Footsteps_Health\Footsteps_Auto\Footsteps\Gravel_Blend\Water\FS_Water_05		21548
+	233388715	Base	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\C5\{C5499C4C-7B2F-72E0-814E-F0CC953D45BA}.wem		\Interactive Music Hierarchy\Default Work Unit\MUS_Exploracion\MUS_Desierto\Desierto_A\Base		460311
 	249749331	Sand_06	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\8D\{8D5B396C-7660-A199-6E6B-9C10B71C2DBF}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Footsteps_Health\Footsteps_Auto\Footsteps\Sand\Sand_06		37140
+	260034214	Base	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\35\{35E593B2-863C-EE81-1278-806BB934DF26}.wem		\Interactive Music Hierarchy\Default Work Unit\MUS_Exploracion\MUS_Cueva\Cueva_B\Base		388759
 	261064542	FS_Water_02	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\3F\{3F7E478E-30BB-CFCB-7A52-23CB0EA920DE}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Footsteps_Health\Footsteps_Auto\Footsteps_SecondStep\Grass_Blend\Water\FS_Water_02		23982
 	268127892	SFX_Latido_Medio	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\D1\{D1441718-25E7-385B-5D04-0CE1348B55ED}.wem		\Actor-Mixer Hierarchy\WU_Recinto_Gameplay\AM_Jugador\BC_Jugador_Cansancio\BC_Latido\RC_Latido_Medio\SFX_Latido_Medio		92768
 	268292605	WATRFlow_Steady Water Flow Under Rocks 01_SLK_WATERSOUNDS	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\50\{50207E74-0C9F-4153-F366-64EA3C2D94A5}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Forest\River\WATRFlow_Steady Water Flow Under Rocks 01_SLK_WATERSOUNDS		6300240
+	274510651	Lead	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\7A\{7AFD1723-7466-9C7C-AF22-B601A6BA0AF4}.wem		\Interactive Music Hierarchy\Default Work Unit\MUS_Exploracion\MUS_Cueva\Cueva_B\Lead		345015
 	275453558	ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 06	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\A6\{A6CE2B79-A2FE-FF24-D910-CF010A698E9A}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Forest\Squirrels\ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 06		1435348
 	299234432	ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 18	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\CA\{CAD29EB4-2C78-C23F-08E8-CF1E662C021E}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Forest\Squirrels\ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 18		1259120
 	303906752	FS_Water_01	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\9C\{9C0E82A7-E4B8-8085-8532-8BEE622246DA}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Footsteps_Health\Footsteps_Auto\Footsteps\Gravel_Blend\Water\FS_Water_01		23982
 	309553333	FS_Grass_05	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\15\{154FA146-EBE0-E872-8348-480EC17AF6D3}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Footsteps_Health\Footsteps_Auto\Footsteps\Grass_Blend\Grass\FS_Grass_05		21818
+	326062300	Base	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\9C\{9CB9D8B4-E134-76D9-65D0-92397680E138}.wem		\Interactive Music Hierarchy\Default Work Unit\MUS_Exploracion\MUS_Desierto\Desierto_B\Base		462631
 	329051993	ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 05	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\78\{7800EB1F-3BD3-82F3-060B-91D032E791D3}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Forest\Frogs\ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 05		2537680
 	330425802	ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 13	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\7C\{7CD5DCA0-0B49-4F69-5316-6773D27D7EB9}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Forest\Squirrels\ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 13		507120
+	337869677	Base	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\9A\{9A0EDDDC-2885-D407-4EC3-5576F3E671A3}.wem		\Interactive Music Hierarchy\Default Work Unit\MUS_Exploracion\MUS_Bosque\Bosque_B\Base		509888
 	346015651	FS_Boots_07	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\47\{4794A9E1-10C2-B63E-6BA2-B2BD79EADDA6}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Footsteps_Health\Footsteps_Auto\Footsteps\Boots_Blend\Boots\FS_Boots_07		11972
 	366605693	ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 10	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\19\{192C8C8E-3CB9-B670-D47D-C2B205F71CD8}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Forest\Frogs\ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 10		4812716
 	395195758	FS_Boots_03	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\00\{0017329D-832F-08BD-BB4D-AE1EE0F9197C}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Footsteps_Health\Footsteps_Auto\Footsteps\Boots_Blend\Boots\FS_Boots_03		11972
@@ -85,6 +98,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	446029919	HurtMoan	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\76\{76663E59-CCE8-1B28-6D64-628FE8C59902}.wem		\Actor-Mixer Hierarchy\WU_Health\HurtMoan_Health\HurtMoan_Phrases\HurtMoan	Pitch -350 cents con randomizer -200/+200 por gemido (rango -550 a -150 cents). Low-pass 40 con randomizer -25/+25 (15-65). Activacion solo con 0<Health<15.	94560
 	463142948	BIRDCrow-LR_Taiwan-Birds, Crow, Cawing, Park, Forest, Taipei, 02	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\58\{58796CBE-0680-49E7-41ED-D377493A0AFE}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Forest\Crows\BIRDCrow-LR_Taiwan-Birds, Crow, Cawing, Park, Forest, Taipei, 02		170220
 	482563619	FS_Gravel_04	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\70\{70C66123-160F-2474-4BD4-BC9D66D323CD}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Footsteps_Health\Footsteps_Auto\Footsteps_SecondStep\Gravel_Blend\Gravel\FS_Gravel_04		14024
+	484544156	Lead	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\2F\{2FEFFBA7-034B-2B5E-D426-D35DF94F5B40}.wem		\Interactive Music Hierarchy\Default Work Unit\MUS_Exploracion\MUS_Desierto\Desierto_A\Lead		468913
 	486038155	FS_Gravel_05	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\2C\{2C7F7E50-4CCF-741F-334B-63A5A05E2469}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Footsteps_Health\Footsteps_Auto\Footsteps\Gravel_Blend\Gravel\FS_Gravel_05		21612
 	505666584	ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 05	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\F1\{F1B28FC3-D5FE-52B8-1A4E-510569C1B8AF}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Forest\Squirrels\ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 05		2240728
 	527544704	ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 13	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\50\{507D2658-EA91-DCD0-7230-3F3794672A6A}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Forest\Frogs\ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 13		9212432
@@ -103,6 +117,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	714685913	ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 12	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\CB\{CBB7A5F0-01C7-E678-5A7D-0DE79E863A6A}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Forest\Frogs\ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 12		1018272
 	734573565	SFX_Respiracion	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\E6\{E631E005-7CB6-5A32-CAFC-424330E5D86A}.wem		\Actor-Mixer Hierarchy\WU_Recinto_Gameplay\AM_Jugador\BC_Jugador_Cansancio\RC_Respiracion\SFX_Respiracion		559200
 	744319191	ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 07	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\4D\{4D1F71C6-2A4C-CC98-8680-375469C318D8}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Forest\Frogs\ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 07		167864
+	751559625	Base	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\AA\{AA5F2196-970A-C638-759F-1DD9FDFE7109}.wem		\Interactive Music Hierarchy\Default Work Unit\MUS_Exploracion\MUS_Bosque\Bosque_A\Base		508525
 	779317129	ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 09	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\9E\{9EF17268-0840-6423-ECC8-E987DE75F16F}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Forest\Frogs\ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 09		3906296
 	779903267	ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 01	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\79\{79F99779-6523-1655-4E39-9DE237087B3E}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Forest\Frogs\ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 01		926600
 	790225800	ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 11	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\A5\{A5CB7DCA-3315-9EC7-1326-805D9C676B54}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Forest\Squirrels\ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 11		148040
@@ -111,17 +126,22 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	825232763	ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 03	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\1A\{1A1A6752-258F-7D73-E912-CB29949D30F3}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Forest\Frogs\ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 03		167152
 	831145866	BIRDCrow-LR_Taiwan-Birds, Crow, Cawing, Park, Forest, Taipei, 01	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\29\{2955FD09-B5B1-63EA-CAFF-0AA1A677EC52}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Forest\Crows\BIRDCrow-LR_Taiwan-Birds, Crow, Cawing, Park, Forest, Taipei, 01		321556
 	839665299	FS_Boots_05	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\51\{516FDA4D-170C-9375-069E-BA95B056137A}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Footsteps_Health\Footsteps_Auto\Footsteps\Boots_Blend\Boots\FS_Boots_05		11972
+	877908892	Base	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\D7\{D758F7F8-E4C5-14EF-8C33-607D111FF133}.wem		\Interactive Music Hierarchy\Default Work Unit\MUS_Exploracion\MUS_Cueva\Cueva_A\Base		387160
 	878457385	FS_Grass_07	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\8E\{8ED27EA1-B7B7-D79F-E689-E688329326FD}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Footsteps_Health\Footsteps_Auto\Footsteps\Grass_Blend\Grass\FS_Grass_07		21816
 	896345850	WINDVege-LR_Taiwan-Wind, Vegetation, Moving Grass, Reed, Birds, Daytime, Taipei, 05	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\4D\{4D563A0C-EF47-6622-4DF5-8665DFC987CF}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Forest\ForestWind\WINDVege-LR_Taiwan-Wind, Vegetation, Moving Grass, Reed, Birds, Daytime, Taipei, 05		354972
 	897391639	FS_Grass_03	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\83\{838C357E-BAFA-65EC-6CCE-C23EB35F3636}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Footsteps_Health\Footsteps_Auto\Footsteps\Grass_Blend\Grass\FS_Grass_03		21816
+	901485531	Lead	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\1F\{1F454483-4088-E259-8BC3-ABFBE617BACA}.wem		\Interactive Music Hierarchy\Default Work Unit\MUS_Exploracion\MUS_Desierto\Desierto_B\Lead		341800
 	905774081	ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 19	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\9C\{9C39BAA0-7E14-E096-262A-003A495606BA}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Forest\Squirrels\ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 19		1305404
+	910213395	Lead	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\84\{8489B97F-FA4B-8D80-C0BF-2CEC87D1B49A}.wem		\Interactive Music Hierarchy\Default Work Unit\MUS_Exploracion\MUS_Cueva\Cueva_A\Lead		350590
 	928206952	Sand_01	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\F4\{F4EF3B96-DB80-2362-3632-1B5D5DF849CE}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Footsteps_Health\Footsteps_Auto\Footsteps\Sand\Sand_01		39786
+	944537590	Lead	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\81\{8161C6C6-6701-FBC2-BAEB-319F53633768}.wem		\Interactive Music Hierarchy\Default Work Unit\MUS_Exploracion\MUS_Bosque\Bosque_A\Lead		340330
 	945413631	ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 10	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\A4\{A4ACA9C3-BC21-A451-2AAD-7EF71D80974E}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Forest\Squirrels\ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 10		918300
 	950300148	ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 16	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\D1\{D1A06523-AEF4-DB39-EF02-DE0F14DA45DA}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Forest\Squirrels\ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 16		231228
 	965085736	SFX_Goteo_Cueva	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\67\{67556618-82D0-06C5-E2D9-DD98ED60089C}.wem		\Actor-Mixer Hierarchy\WU_Recinto_Gameplay\AM_Cueva\BC_Amb_Cueva\SFX_Goteo_Cueva		3019212
 	968639553	SFX_Piedra_Cueva	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\9A\{9A93239E-D22F-0ADA-E72B-43FCA9A74A7B}.wem		\Actor-Mixer Hierarchy\WU_Recinto_Gameplay\AM_Cueva\BC_Amb_Cueva\RC_Piedras_Cueva\SFX_Piedra_Cueva		144748
 	973983468	FS_Boots_09	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\E5\{E5F34F05-8E5D-69D6-B0BA-8B7FD45CE8D4}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Footsteps_Health\Footsteps_Auto\Footsteps\Boots_Blend\Boots\FS_Boots_09		11972
 	982412026	ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 07	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\B4\{B40C1957-E2A7-ED5A-EFDB-5E470D1A7317}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Forest\Squirrels\ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 07		432872
+	984154559	Lead	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\CC\{CC391AA6-5A6C-A057-1CD9-29B98F7CD68C}.wem		\Interactive Music Hierarchy\Default Work Unit\MUS_Exploracion\MUS_Bosque\Bosque_B\Lead		339665
 	987053379	ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 02	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\0A\{0AF67B0C-6C52-A10A-6D04-89DCE92488C9}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Forest\Squirrels\ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 02		1717748
 	1009471492	FS_Grass_06	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\46\{46E966C8-C196-FC52-7A81-F9139CAF1430}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Footsteps_Health\Footsteps_Auto\Footsteps_SecondStep\Grass_Blend\Grass\FS_Grass_06		21816
 	1016437004	BIRDCrow-LR_Taiwan-Birds, Crow, Cawing, Wings, Fly, Park, Forest, Taipei	F:\Estudio\UADE\Música y Sonido para Videojuegos\TP1\.cache\3E\{3E9A7F8F-5BBA-4645-56FE-0572826F581F}.wem		\Actor-Mixer Hierarchy\Default Work Unit\Forest\Crows\BIRDCrow-LR_Taiwan-Birds, Crow, Cawing, Wings, Fly, Park, Forest, Taipei		557216

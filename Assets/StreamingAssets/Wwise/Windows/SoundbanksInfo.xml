@@ -9,7 +9,7 @@
 	</RootPaths>
 	<DialogueEvents/>
 	<SoundBanks>
-		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{4CD95D56-12CE-56DE-8CC6-EB6A01D4F0CC}">
+		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{8D8AE824-F576-C874-F333-AD4ECA8B668B}">
 			<ShortName>Init</ShortName>
 			<Path>Init.bnk</Path>
 			<Plugins>
@@ -17,6 +17,7 @@
 					<Plugin Id="823141406" Name="FX_RoomVerb_Cueva (Custom)" LibName="Wwise RoomVerb" LibId="7733251"/>
 				</Custom>
 				<ShareSets>
+					<Plugin Id="1459522457" Name="Brick_Wall_Minus_1dB_Peak_Fast_Release" LibName="Wwise Peak Limiter" LibId="7208963"/>
 					<Plugin Id="3658892639" Name="FX_RoomVerb_Cueva" LibName="Wwise RoomVerb" LibId="7733251"/>
 				</ShareSets>
 				<AudioDevices>
@@ -25,7 +26,14 @@
 				</AudioDevices>
 			</Plugins>
 			<Busses>
-				<Bus Id="3803692087" Name="Master Audio Bus"/>
+				<Bus Id="1730564739" Name="Musica"/>
+				<Bus Id="3803692087" Name="Master Audio Bus">
+					<PluginRefs>
+						<ShareSets>
+							<PluginRef Id="1459522457"/>
+						</ShareSets>
+					</PluginRefs>
+				</Bus>
 			</Busses>
 			<AuxBusses>
 				<AuxBus Id="399364303" Name="Aux_Reverb_PasosCueva">
@@ -44,6 +52,7 @@
 				</AuxBus>
 			</AuxBusses>
 			<GameParameters>
+				<GameParameter Id="89486527" Name="Musica_Intensidad"/>
 				<GameParameter Id="822163944" Name="SS_Air_RPM"/>
 				<GameParameter Id="1029930033" Name="SS_Air_Fury"/>
 				<GameParameter Id="1351367891" Name="SS_Air_Fear"/>
@@ -64,6 +73,14 @@
 					<States>
 						<State Id="748895195" Name="None"/>
 						<State Id="2213992659" Name="Exterior"/>
+						<State Id="2274601469" Name="Cueva"/>
+					</States>
+				</StateGroup>
+				<StateGroup Id="2307849700" Name="Zona_Musical">
+					<States>
+						<State Id="349474162" Name="Desierto"/>
+						<State Id="748895195" Name="None"/>
+						<State Id="1641284458" Name="Bosque"/>
 						<State Id="2274601469" Name="Cueva"/>
 					</States>
 				</StateGroup>
@@ -208,7 +225,7 @@
 				</AcousticTexture>
 			</AcousticTextures>
 		</SoundBank>
-		<SoundBank Id="1918721448" Type="User" Language="SFX" Hash="{5A53A87C-72F6-D414-3DEB-6945F6D2C982}">
+		<SoundBank Id="1918721448" Type="User" Language="SFX" Hash="{EC9B37B2-B7D6-5175-FEFC-F8A8AA29C7C4}">
 			<ShortName>TP1_Unity</ShortName>
 			<Path>TP1_Unity.bnk</Path>
 			<Media>
@@ -292,9 +309,17 @@
 					<ShortName>SFX\FS_Water_05.wav</ShortName>
 					<CachePath>D8/{D88BC579-41E3-AA7B-6F62-E9A78374139D}.wem</CachePath>
 				</File>
+				<File Id="233388715" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music\Desierto\MUS_Desierto_A_Base.wav</ShortName>
+					<CachePath>C5/{C5499C4C-7B2F-72E0-814E-F0CC953D45BA}.wem</CachePath>
+				</File>
 				<File Id="249749331" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Sand\Sand_06.wav</ShortName>
 					<CachePath>8D/{8D5B396C-7660-A199-6E6B-9C10B71C2DBF}.wem</CachePath>
+				</File>
+				<File Id="260034214" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music\Cueva\MUS_Cueva_B_Base.wav</ShortName>
+					<CachePath>35/{35E593B2-863C-EE81-1278-806BB934DF26}.wem</CachePath>
 				</File>
 				<File Id="261064542" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>SFX\FS_Water_02.wav</ShortName>
@@ -307,6 +332,10 @@
 				<File Id="268292605" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>WATRFlow_Steady Water Flow Under Rocks 01_SLK_WATERSOUNDS.wav</ShortName>
 					<CachePath>50/{50207E74-0C9F-4153-F366-64EA3C2D94A5}.wem</CachePath>
+				</File>
+				<File Id="274510651" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music\Cueva\MUS_Cueva_B_Lead.wav</ShortName>
+					<CachePath>7A/{7AFD1723-7466-9C7C-AF22-B601A6BA0AF4}.wem</CachePath>
 				</File>
 				<File Id="275453558" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 06.wav</ShortName>
@@ -324,6 +353,10 @@
 					<ShortName>SFX\FS_Grass_05.wav</ShortName>
 					<CachePath>15/{154FA146-EBE0-E872-8348-480EC17AF6D3}.wem</CachePath>
 				</File>
+				<File Id="326062300" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music\Desierto\MUS_Desierto_B_Base.wav</ShortName>
+					<CachePath>9C/{9CB9D8B4-E134-76D9-65D0-92397680E138}.wem</CachePath>
+				</File>
 				<File Id="329051993" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 05.wav</ShortName>
 					<CachePath>78/{7800EB1F-3BD3-82F3-060B-91D032E791D3}.wem</CachePath>
@@ -331,6 +364,10 @@
 				<File Id="330425802" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 13.wav</ShortName>
 					<CachePath>7C/{7CD5DCA0-0B49-4F69-5316-6773D27D7EB9}.wem</CachePath>
+				</File>
+				<File Id="337869677" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music\Bosque\MUS_Bosque_B_Base.wav</ShortName>
+					<CachePath>9A/{9A0EDDDC-2885-D407-4EC3-5576F3E671A3}.wem</CachePath>
 				</File>
 				<File Id="346015651" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>SFX\FS_Boots_07.wav</ShortName>
@@ -367,6 +404,10 @@
 				<File Id="482563619" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>SFX\FS_Gravel_04.wav</ShortName>
 					<CachePath>70/{70C66123-160F-2474-4BD4-BC9D66D323CD}.wem</CachePath>
+				</File>
+				<File Id="484544156" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music\Desierto\MUS_Desierto_A_Lead.wav</ShortName>
+					<CachePath>2F/{2FEFFBA7-034B-2B5E-D426-D35DF94F5B40}.wem</CachePath>
 				</File>
 				<File Id="486038155" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>SFX\FS_Gravel_05.wav</ShortName>
@@ -440,6 +481,10 @@
 					<ShortName>ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 07.wav</ShortName>
 					<CachePath>4D/{4D1F71C6-2A4C-CC98-8680-375469C318D8}.wem</CachePath>
 				</File>
+				<File Id="751559625" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music\Bosque\MUS_Bosque_A_Base.wav</ShortName>
+					<CachePath>AA/{AA5F2196-970A-C638-759F-1DD9FDFE7109}.wem</CachePath>
+				</File>
 				<File Id="779317129" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 09.wav</ShortName>
 					<CachePath>9E/{9EF17268-0840-6423-ECC8-E987DE75F16F}.wem</CachePath>
@@ -472,6 +517,10 @@
 					<ShortName>SFX\FS_Boots_05.wav</ShortName>
 					<CachePath>51/{516FDA4D-170C-9375-069E-BA95B056137A}.wem</CachePath>
 				</File>
+				<File Id="877908892" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music\Cueva\MUS_Cueva_A_Base.wav</ShortName>
+					<CachePath>D7/{D758F7F8-E4C5-14EF-8C33-607D111FF133}.wem</CachePath>
+				</File>
 				<File Id="878457385" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>SFX\FS_Grass_07.wav</ShortName>
 					<CachePath>8E/{8ED27EA1-B7B7-D79F-E689-E688329326FD}.wem</CachePath>
@@ -484,13 +533,25 @@
 					<ShortName>SFX\FS_Grass_03.wav</ShortName>
 					<CachePath>83/{838C357E-BAFA-65EC-6CCE-C23EB35F3636}.wem</CachePath>
 				</File>
+				<File Id="901485531" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music\Desierto\MUS_Desierto_B_Lead.wav</ShortName>
+					<CachePath>1F/{1F454483-4088-E259-8BC3-ABFBE617BACA}.wem</CachePath>
+				</File>
 				<File Id="905774081" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 19.wav</ShortName>
 					<CachePath>9C/{9C39BAA0-7E14-E096-262A-003A495606BA}.wem</CachePath>
 				</File>
+				<File Id="910213395" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music\Cueva\MUS_Cueva_A_Lead.wav</ShortName>
+					<CachePath>84/{8489B97F-FA4B-8D80-C0BF-2CEC87D1B49A}.wem</CachePath>
+				</File>
 				<File Id="928206952" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Sand\Sand_01.wav</ShortName>
 					<CachePath>F4/{F4EF3B96-DB80-2362-3632-1B5D5DF849CE}.wem</CachePath>
+				</File>
+				<File Id="944537590" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music\Bosque\MUS_Bosque_A_Lead.wav</ShortName>
+					<CachePath>81/{8161C6C6-6701-FBC2-BAEB-319F53633768}.wem</CachePath>
 				</File>
 				<File Id="945413631" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 10.wav</ShortName>
@@ -515,6 +576,10 @@
 				<File Id="982412026" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 07.wav</ShortName>
 					<CachePath>B4/{B40C1957-E2A7-ED5A-EFDB-5E470D1A7317}.wem</CachePath>
+				</File>
+				<File Id="984154559" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music\Bosque\MUS_Bosque_B_Lead.wav</ShortName>
+					<CachePath>CC/{CC391AA6-5A6C-A057-1CD9-29B98F7CD68C}.wem</CachePath>
 				</File>
 				<File Id="987053379" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 02.wav</ShortName>
@@ -768,6 +833,37 @@
 						<AuxBusRef Id="2867456295" Name="Aux_Reverb_Cueva"/>
 					</AuxBusRefs>
 				</Event>
+				<Event Id="4237703276" Name="Play_Musica" DurationType="Infinite">
+					<SwitchContainers>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="2307849700" Id="1641284458"/>
+							<MediaRefs>
+								<MediaRef Id="337869677"/>
+								<MediaRef Id="751559625"/>
+								<MediaRef Id="944537590"/>
+								<MediaRef Id="984154559"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="2307849700" Id="2274601469"/>
+							<MediaRefs>
+								<MediaRef Id="260034214"/>
+								<MediaRef Id="274510651"/>
+								<MediaRef Id="877908892"/>
+								<MediaRef Id="910213395"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="2307849700" Id="349474162"/>
+							<MediaRefs>
+								<MediaRef Id="233388715"/>
+								<MediaRef Id="326062300"/>
+								<MediaRef Id="484544156"/>
+								<MediaRef Id="901485531"/>
+							</MediaRefs>
+						</SwitchContainer>
+					</SwitchContainers>
+				</Event>
 				<Event Id="3391162429" Name="Set_Recinto_Cueva" DurationType="OneShot" DurationMin="0" DurationMax="0">
 					<ActionSetState>
 						<ActionSetStateEntry GroupId="243029935" Id="2274601469" Name="Cueva"/>
@@ -784,8 +880,10 @@
 				<Event Id="2963349357" Name="Stop_Footsteps" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
 				<Event Id="2822004294" Name="Stop_HurtMoan" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
 				<Event Id="3277236340" Name="Stop_Jugador_Cansancio" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="3034517274" Name="Stop_Musica" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
 			</Events>
 			<GameParameters>
+				<GameParameter Id="89486527" Name="Musica_Intensidad"/>
 				<GameParameter Id="1493153371" Name="PlayerSpeed"/>
 				<GameParameter Id="3124931783" Name="Cansancio_Jugador"/>
 				<GameParameter Id="3677180323" Name="Health"/>
@@ -796,6 +894,14 @@
 					<States>
 						<State Id="748895195" Name="None"/>
 						<State Id="2213992659" Name="Exterior"/>
+						<State Id="2274601469" Name="Cueva"/>
+					</States>
+				</StateGroup>
+				<StateGroup Id="2307849700" Name="Zona_Musical">
+					<States>
+						<State Id="349474162" Name="Desierto"/>
+						<State Id="748895195" Name="None"/>
+						<State Id="1641284458" Name="Bosque"/>
 						<State Id="2274601469" Name="Cueva"/>
 					</States>
 				</StateGroup>
@@ -813,5 +919,5 @@
 			</SwitchGroups>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{03E212D0-FE60-C268-465B-6D917946DCFA}</FileHash>
+	<FileHash>{BCCD9E53-192F-C57D-80BF-6ADDC756C195}</FileHash>
 </SoundBanksInfo>

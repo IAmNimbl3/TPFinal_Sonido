@@ -35,11 +35,13 @@ namespace TP1
         Type engine;
         MethodInfo post, rtpc, state, switches;
         public bool AudioReady { get; private set; }
+        public float Speed => footSpeed;
+        MusicaInteractiva music;
         public string BankStatus { get; private set; } = "Sin cargar";
         public uint LastPlayingId { get; private set; }
         void Start()
         {
-            controller = GetComponent<CharacterController>(); spawn = transform.position;
+            controller = GetComponent<CharacterController>(); spawn = transform.position; music = GetComponent<MusicaInteractiva>();
             Cursor.lockState = CursorLockMode.Locked; Cursor.visible = false;
             engine = AppDomain.CurrentDomain.GetAssemblies().Select(a=>a.GetType("AkUnitySoundEngine") ?? a.GetType("AkSoundEngine")).FirstOrDefault(t=>t!=null);
             if(engine != null)
@@ -201,8 +203,8 @@ namespace TP1
                 staminaFill.fillAmount=stamina/100;
                 staminaFill.color=Exhausted?new Color(.8f,.35f,.2f):Color.Lerp(new Color(.85f,.58f,.25f),new Color(.55f,.8f,.77f),stamina/100);
             }
-            if(audioText) audioText.text=AudioReady?"WWISE  /  CONECTADO":"WWISE  /  INTEGRACIÓN PENDIENTE";
-            if(hintText) hintText.text=paused?"PAUSA · ESC para continuar":health<15?"Herido · H para recuperar vida":"WASD caminar   SHIFT correr   H herida   F linterna   R volver   ESC cursor";
+            if(audioText) audioText.text=(AudioReady?"WWISE  /  CONECTADO":"WWISE  /  INTEGRACIÓN PENDIENTE")+(music?(music.Enabled?"    •    MÚSICA ON":"    •    MÚSICA OFF"):"");
+            if(hintText) hintText.text=paused?"PAUSA · ESC para continuar":health<15?"Herido · H para recuperar vida":"WASD caminar   SHIFT correr   H herida   F linterna   M música   R volver   ESC cursor";
         }
         void OnApplicationQuit() { quitting=true; }
         void OnDisable()

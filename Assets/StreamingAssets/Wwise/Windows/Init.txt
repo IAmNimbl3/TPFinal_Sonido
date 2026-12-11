@@ -1,10 +1,15 @@
 State Group	ID	Name			Wwise Object Path	Notes
 	243029935	Recinto			\WU_Recinto_Gameplay\Recinto	
+	2307849700	Zona_Musical			\Default Work Unit\Zona_Musical	Zona del jugador para la música interactiva. La fija Unity (ForestExplorer).
 
 State	ID	Name	State Group			Notes
 	748895195	None	Recinto			
 	2213992659	Exterior	Recinto			
 	2274601469	Cueva	Recinto			
+	349474162	Desierto	Zona_Musical			
+	748895195	None	Zona_Musical			
+	1641284458	Bosque	Zona_Musical			
+	2274601469	Cueva	Zona_Musical			
 
 Game Parameter	ID	Name			Wwise Object Path	Notes
 	504532776	Brick			\Factory Acoustic Textures\Textures\Brick	
@@ -23,6 +28,7 @@ Game Parameter	ID	Name			Wwise Object Path	Notes
 	4262522749	Wood_Bright			\Factory Acoustic Textures\Textures\Wood_Bright	
 
 Audio Bus	ID	Name			Wwise Object Path	Notes
+	1730564739	Musica			\Default Work Unit\Master Audio Bus\Musica	Música interactiva. Fuera de los buses del mundo: no la afectan la reverb ni los States de recinto.
 	3803692087	Master Audio Bus			\Default Work Unit\Master Audio Bus	
 
 Auxiliary Bus	ID	Name			Wwise Object Path	Notes
@@ -31,6 +37,7 @@ Auxiliary Bus	ID	Name			Wwise Object Path	Notes
 
 Effect plug-ins	ID	Name	Type				Notes
 	823141406	FX_RoomVerb_Cueva (Custom)	Wwise RoomVerb			
+	1459522457	Brick_Wall_Minus_1dB_Peak_Fast_Release	Wwise Peak Limiter			
 	3658892639	FX_RoomVerb_Cueva	Wwise RoomVerb			
 
 Audio Devices	ID	Name	Type				Notes

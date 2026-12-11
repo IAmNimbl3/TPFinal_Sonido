@@ -163,9 +163,9 @@ namespace TP1
             }
             AmbientZone=enclosure=="Cueva"?"Cueva":DesertLayout.InDesert(p)?"Desierto":"Bosque";
             FadeAmbienceTowardDesert();
-            // El pulso de Footsteps_Auto se acorta con Velocidad_Jugador (0.5 s caminando, 0.33 s corriendo).
+            // El pulso de Footsteps_Auto sigue a PlayerSpeed: 0.65 s quieto, 0.5 s caminando, 0.3 s corriendo.
             footSpeed=Mathf.MoveTowards(footSpeed,new Vector2(controller.velocity.x,controller.velocity.z).magnitude,12*Time.deltaTime);
-            SetParameter("Velocidad_Jugador",footSpeed);
+            SetParameter("PlayerSpeed",footSpeed);
             string nextSurface=ResolveSurface();
             if(nextSurface!=surface || !initialized)
             { surface=nextSurface; if(AudioReady) switches?.Invoke(null,new object[]{"Footstep_Type",surface,gameObject}); }

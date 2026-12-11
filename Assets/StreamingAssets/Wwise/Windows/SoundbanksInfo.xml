@@ -9,7 +9,7 @@
 	</RootPaths>
 	<DialogueEvents/>
 	<SoundBanks>
-		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{187D1FC1-4FAB-EB64-783D-EFDF8C6FB5EC}">
+		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{4CD95D56-12CE-56DE-8CC6-EB6A01D4F0CC}">
 			<ShortName>Init</ShortName>
 			<Path>Init.bnk</Path>
 			<Plugins>
@@ -47,7 +47,7 @@
 				<GameParameter Id="822163944" Name="SS_Air_RPM"/>
 				<GameParameter Id="1029930033" Name="SS_Air_Fury"/>
 				<GameParameter Id="1351367891" Name="SS_Air_Fear"/>
-				<GameParameter Id="2392476035" Name="Velocidad_Jugador"/>
+				<GameParameter Id="1493153371" Name="PlayerSpeed"/>
 				<GameParameter Id="2648548617" Name="SS_Air_Month"/>
 				<GameParameter Id="3002758120" Name="SS_Air_Freefall"/>
 				<GameParameter Id="3074696722" Name="SS_Air_Size"/>
@@ -71,6 +71,7 @@
 			<SwitchGroups>
 				<SwitchGroup Id="2615620554" Name="Footstep_Type">
 					<Switches>
+						<Switch Id="803837735" Name="Sand"/>
 						<Switch Id="2185786256" Name="Gravel"/>
 						<Switch Id="2305815328" Name="Boots"/>
 						<Switch Id="2654748154" Name="Water"/>
@@ -207,13 +208,17 @@
 				</AcousticTexture>
 			</AcousticTextures>
 		</SoundBank>
-		<SoundBank Id="1918721448" Type="User" Language="SFX" Hash="{DF2DA1C9-F0B9-DC30-16C4-343B608873DA}">
+		<SoundBank Id="1918721448" Type="User" Language="SFX" Hash="{5A53A87C-72F6-D414-3DEB-6945F6D2C982}">
 			<ShortName>TP1_Unity</ShortName>
 			<Path>TP1_Unity.bnk</Path>
 			<Media>
 				<File Id="9478094" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>WINDVege-LR_Taiwan-Wind, Vegetation, Moving Grass, Reed, Birds, Daytime, Taipei, 01.wav</ShortName>
 					<CachePath>97/{979E9843-4927-1693-2123-3CF5E0C2389A}.wem</CachePath>
+				</File>
+				<File Id="21178084" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Sand\Sand_02.wav</ShortName>
+					<CachePath>BD/{BD466F71-3B5E-E1B8-10E3-305B73FDB4C6}.wem</CachePath>
 				</File>
 				<File Id="38687184" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 17.wav</ShortName>
@@ -259,6 +264,10 @@
 					<ShortName>SFX\FS_Grass_02.wav</ShortName>
 					<CachePath>7F/{7F2F21B0-4DF4-DC69-6DFE-B5C71B388469}.wem</CachePath>
 				</File>
+				<File Id="138582908" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Sand\Sand_05.wav</ShortName>
+					<CachePath>FF/{FFC9B9DD-8F23-EB00-EEB0-81D3C7E75EAC}.wem</CachePath>
+				</File>
 				<File Id="162282518" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>SFX\FS_Water_04.wav</ShortName>
 					<CachePath>C9/{C90D83F9-FD25-AD4E-8EBF-8498FC7EF152}.wem</CachePath>
@@ -271,6 +280,10 @@
 					<ShortName>SFX\FS_Gravel_10.wav</ShortName>
 					<CachePath>1A/{1AA0944F-2B44-0D7B-670C-E1BF493B2B38}.wem</CachePath>
 				</File>
+				<File Id="182057280" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Sand\Sand_04.wav</ShortName>
+					<CachePath>18/{18C66686-F32F-7280-0473-F4D1FF2C2524}.wem</CachePath>
+				</File>
 				<File Id="196179185" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>SFX\FS_Water_03.wav</ShortName>
 					<CachePath>63/{63B0CB6F-144C-45B6-4738-93EE94B43542}.wem</CachePath>
@@ -278,6 +291,10 @@
 				<File Id="212297623" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>SFX\FS_Water_05.wav</ShortName>
 					<CachePath>D8/{D88BC579-41E3-AA7B-6F62-E9A78374139D}.wem</CachePath>
+				</File>
+				<File Id="249749331" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Sand\Sand_06.wav</ShortName>
+					<CachePath>8D/{8D5B396C-7660-A199-6E6B-9C10B71C2DBF}.wem</CachePath>
 				</File>
 				<File Id="261064542" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>SFX\FS_Water_02.wav</ShortName>
@@ -471,6 +488,10 @@
 					<ShortName>ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 19.wav</ShortName>
 					<CachePath>9C/{9C39BAA0-7E14-E096-262A-003A495606BA}.wem</CachePath>
 				</File>
+				<File Id="928206952" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Sand\Sand_01.wav</ShortName>
+					<CachePath>F4/{F4EF3B96-DB80-2362-3632-1B5D5DF849CE}.wem</CachePath>
+				</File>
 				<File Id="945413631" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 10.wav</ShortName>
 					<CachePath>A4/{A4ACA9C3-BC21-A451-2AAD-7EF71D80974E}.wem</CachePath>
@@ -523,6 +544,10 @@
 					<ShortName>WATRFlow-LR_Thailand-Water, Flow, River, Birds, Distance Rooster, Calm, Daytime.wav</ShortName>
 					<CachePath>C0/{C03C82CC-1B4A-C90C-84CA-43083D1DD693}.wem</CachePath>
 				</File>
+				<File Id="1040739110" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Sand\Sand_03.wav</ShortName>
+					<CachePath>30/{305B4A69-FB66-16D6-8B58-8ACB1E1EAC26}.wem</CachePath>
+				</File>
 				<File Id="1049464813" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 04.wav</ShortName>
 					<CachePath>D3/{D34FABC7-F84F-C98F-CF89-CCC021F51418}.wem</CachePath>
@@ -555,7 +580,6 @@
 						<MediaRef Id="96085546"/>
 						<MediaRef Id="101319011"/>
 						<MediaRef Id="169578347"/>
-						<MediaRef Id="268292605"/>
 						<MediaRef Id="275453558"/>
 						<MediaRef Id="299234432"/>
 						<MediaRef Id="329051993"/>
@@ -588,10 +612,8 @@
 						<MediaRef Id="982412026"/>
 						<MediaRef Id="987053379"/>
 						<MediaRef Id="1016437004"/>
-						<MediaRef Id="1024192534"/>
 						<MediaRef Id="1049464813"/>
 						<MediaRef Id="1053483067"/>
-						<MediaRef Id="1073420255"/>
 					</MediaRefs>
 					<PluginRefs>
 						<Custom>
@@ -668,6 +690,17 @@
 							</MediaRefs>
 						</SwitchContainer>
 						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="2615620554" Id="803837735"/>
+							<MediaRefs>
+								<MediaRef Id="21178084"/>
+								<MediaRef Id="138582908"/>
+								<MediaRef Id="182057280"/>
+								<MediaRef Id="249749331"/>
+								<MediaRef Id="928206952"/>
+								<MediaRef Id="1040739110"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
 							<SwitchValue GroupType="Switch" GroupId="2615620554" Id="2185786256"/>
 							<MediaRefs>
 								<MediaRef Id="75477673"/>
@@ -708,6 +741,17 @@
 								<MediaRef Id="1009471492"/>
 							</MediaRefs>
 						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="2615620554" Id="803837735"/>
+							<MediaRefs>
+								<MediaRef Id="21178084"/>
+								<MediaRef Id="138582908"/>
+								<MediaRef Id="182057280"/>
+								<MediaRef Id="249749331"/>
+								<MediaRef Id="928206952"/>
+								<MediaRef Id="1040739110"/>
+							</MediaRefs>
+						</SwitchContainer>
 					</SwitchContainers>
 				</Event>
 				<Event Id="1807691164" Name="Play_HurtMoan" DurationType="Infinite">
@@ -742,7 +786,7 @@
 				<Event Id="3277236340" Name="Stop_Jugador_Cansancio" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
 			</Events>
 			<GameParameters>
-				<GameParameter Id="2392476035" Name="Velocidad_Jugador"/>
+				<GameParameter Id="1493153371" Name="PlayerSpeed"/>
 				<GameParameter Id="3124931783" Name="Cansancio_Jugador"/>
 				<GameParameter Id="3677180323" Name="Health"/>
 				<GameParameter Id="3727917063" Name="DistanceToRiver"/>
@@ -759,6 +803,7 @@
 			<SwitchGroups>
 				<SwitchGroup Id="2615620554" Name="Footstep_Type">
 					<Switches>
+						<Switch Id="803837735" Name="Sand"/>
 						<Switch Id="2185786256" Name="Gravel"/>
 						<Switch Id="2305815328" Name="Boots"/>
 						<Switch Id="2654748154" Name="Water"/>
@@ -768,5 +813,5 @@
 			</SwitchGroups>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{0C682043-5351-1577-9836-706E83EFB489}</FileHash>
+	<FileHash>{03E212D0-FE60-C268-465B-6D917946DCFA}</FileHash>
 </SoundBanksInfo>

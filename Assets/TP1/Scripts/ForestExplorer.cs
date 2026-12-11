@@ -185,14 +185,18 @@ namespace TP1
             }
             // The rendered water plane is at 0.625 m. Raised stone stays dry.
             float floor=found?ground.point.y:p.y;
-            if(DesertLayout.InDesert(p)) return "Boots";
             if(enclosure=="Cueva"&&floor<1.55f&&Mathf.Pow((p.x-21)/1.5f,2)+Mathf.Pow((p.z-36)/2f,2)<1)return "Water";
             if(ForestLayout.RiverDistance(p.x,p.z)<=.001f && floor<.65f && p.y<.85f)return "Water";
             if(found)for(var t=ground.collider.transform;t!=null;t=t.parent) {
                 if(t.name=="SenderoPiedra"||t.name=="Piso de cueva"||t.name=="ArcoRuina"||t.name=="ColumnaRota"||t.name=="RocaMusgo"||t.name.StartsWith("Vado"))return "Gravel";
+                // Cañón (de la rama audio/arena): arena suelta suena a Sand; lajas, rocas y ruinas, a Gravel.
+                if(t.name=="Arena del cañón"||t.name=="DunaDesierto")return "Sand";
+                if(t.name=="LajaDesierto"||t.name=="RocasDesierto"||t.name=="MesaArenisca"||t.name=="ArcoDesierto"||t.name=="MuroDesierto"||t.name=="PortalDesierto")return "Gravel";
+                if(t.name=="Terreno"&&p.x < -34)return "Sand";
                 if(t.name=="SueloBosque"||t.name=="Terreno")return "Grass";
             }
-            return "Grass";
+            // Lo que no se reconoce toma el suelo de la zona: arena en el cañón, pasto en el bosque.
+            return p.x < -34 ? "Sand" : "Grass";
         }
         void UpdateHud()
         {

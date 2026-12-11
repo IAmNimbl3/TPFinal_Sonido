@@ -1,0 +1,27 @@
+PASOS DE ARENA — integración para la entrega
+
+Fuente: Sound Arena.wav, incluido en el ZIP del usuario. Se conservaron sus sonidos y se prepararon seis recortes mono de 0,42–0,47 s con fades de 12 ms; no son seis grabaciones independientes.
+
+Implementado en Wwise:
+1. Switch Footstep_Type / Sand. Asignado en Footsteps y Footsteps_SecondStep.
+2. Random Containers Sand, Shuffle y exclusión de los dos últimos elementos.
+3. Variación aleatoria de pitch de ±65 cents y volumen de ±1,5 dB.
+4. Game Parameter PlayerSpeed, rango 0–6 m/s, alimentado por la velocidad real del CharacterController.
+5. RTPC de cadencia en Footsteps_Auto: 0 m/s = 0,65 s; 3,1 m/s = 0,5 s; 5,7 m/s = 0,3 s. Afecta todas las superficies, manteniendo las transiciones entre ambos pies.
+6. RTPC de volumen en Sand: de -4 dB en reposo a -2 dB caminando y +1 dB corriendo; se combina con el ajuste base y randomización.
+7. Se conservan los sistemas de la copia local probada; esto no confirma la reconciliación con la mezcla posterior de Mauro. No se añadió un ambiente de viento utilizando una grabación de pasos.
+
+Unity resuelve el piso mediante raycast: Arena del cañón y DunaDesierto usan Sand; lajas, rocas y ruinas usan Gravel. No fuerza arena sobre todo el bioma. Al detenerse, el evento de pasos se detiene.
+
+Demostración sugerida:
+- Caminar del bosque al desierto: mostrar cambio Grass → Sand.
+- Subirse a una laja: mostrar Gravel y volver a Sand al bajar.
+- Mantener SHIFT: observar PlayerSpeed y la curva de cadencia en Wwise Profiler.
+- Caminar varios segundos para demostrar variación sin repetición inmediata.
+- Agotar stamina y comparar la recuperación con el RTPC de cansancio ya existente.
+
+Verificación: banco generado con 0 warnings/errores; runtime Sand confirmado por ID nativo; PlayerSpeed nativo 3,10 caminando y 5,70 corriendo. Capturas de salida en Verificacion/Arena-Caminar.wav y Arena-Correr.wav en la copia de trabajo original (Verificacion está ignorado por Git).
+
+Proyecto Wwise editable: https://github.com/MauroUr/TP1-Sonido, rama audio/arena; archivo TP1.wproj en la raíz. Copia local: F:/Sonido/TP1-Sonido. Unity se mantiene en https://github.com/IAmNimbl3/TPFinal_Sonido. El repo de Unity contiene los bancos generados y el código de integración, no los Work Units ni Originals. Las ramas de arena conservan la implementación local probada; queda pendiente reconciliar la mezcla con origin/main de Mauro.
+
+Extensiones opcionales, NO implementadas: oclusión 3D para emisores de ambiente detrás de las formaciones, y un RTPC WindExposure con capas independientes de viento usando grabaciones adecuadas. No se afirma una mejora garantizada de la nota: la guía ayuda a demostrar las técnicas implementadas.

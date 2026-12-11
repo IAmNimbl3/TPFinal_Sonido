@@ -17,7 +17,7 @@
     "Id": "1355168291",
     "Type": "User",
     "Language": "SFX",
-    "Hash": "{187D1FC1-4FAB-EB64-783D-EFDF8C6FB5EC}",
+    "Hash": "{4CD95D56-12CE-56DE-8CC6-EB6A01D4F0CC}",
     "ShortName": "Init",
     "Path": "Init.bnk",
     "Plugins": {
@@ -96,8 +96,8 @@
       "Name": "SS_Air_Fear"
      },
      {
-      "Id": "2392476035",
-      "Name": "Velocidad_Jugador"
+      "Id": "1493153371",
+      "Name": "PlayerSpeed"
      },
      {
       "Id": "2648548617",
@@ -165,6 +165,10 @@
       "Id": "2615620554",
       "Name": "Footstep_Type",
       "Switches": [
+       {
+        "Id": "803837735",
+        "Name": "Sand"
+       },
        {
         "Id": "2185786256",
         "Name": "Gravel"
@@ -638,7 +642,7 @@
     "Id": "1918721448",
     "Type": "User",
     "Language": "SFX",
-    "Hash": "{DF2DA1C9-F0B9-DC30-16C4-343B608873DA}",
+    "Hash": "{EEEA8DBF-F4FB-C67C-2AF0-B791F6CAB59D}",
     "ShortName": "TP1_Unity",
     "Path": "TP1_Unity.bnk",
     "Media": [
@@ -649,6 +653,14 @@
       "Location": "Memory",
       "ShortName": "WINDVege-LR_Taiwan-Wind, Vegetation, Moving Grass, Reed, Birds, Daytime, Taipei, 01.wav",
       "CachePath": "97/{979E9843-4927-1693-2123-3CF5E0C2389A}.wem"
+     },
+     {
+      "Id": "21178084",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Sand\\Sand_02.wav",
+      "CachePath": "BD/{BD466F71-3B5E-E1B8-10E3-305B73FDB4C6}.wem"
      },
      {
       "Id": "38687184",
@@ -739,6 +751,14 @@
       "CachePath": "7F/{7F2F21B0-4DF4-DC69-6DFE-B5C71B388469}.wem"
      },
      {
+      "Id": "138582908",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Sand\\Sand_05.wav",
+      "CachePath": "FF/{FFC9B9DD-8F23-EB00-EEB0-81D3C7E75EAC}.wem"
+     },
+     {
       "Id": "162282518",
       "Language": "SFX",
       "Streaming": "false",
@@ -763,6 +783,14 @@
       "CachePath": "1A/{1AA0944F-2B44-0D7B-670C-E1BF493B2B38}.wem"
      },
      {
+      "Id": "182057280",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Sand\\Sand_04.wav",
+      "CachePath": "18/{18C66686-F32F-7280-0473-F4D1FF2C2524}.wem"
+     },
+     {
       "Id": "196179185",
       "Language": "SFX",
       "Streaming": "false",
@@ -777,6 +805,14 @@
       "Location": "Memory",
       "ShortName": "SFX\\FS_Water_05.wav",
       "CachePath": "D8/{D88BC579-41E3-AA7B-6F62-E9A78374139D}.wem"
+     },
+     {
+      "Id": "249749331",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Sand\\Sand_06.wav",
+      "CachePath": "8D/{8D5B396C-7660-A199-6E6B-9C10B71C2DBF}.wem"
      },
      {
       "Id": "261064542",
@@ -1163,6 +1199,14 @@
       "CachePath": "9C/{9C39BAA0-7E14-E096-262A-003A495606BA}.wem"
      },
      {
+      "Id": "928206952",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Sand\\Sand_01.wav",
+      "CachePath": "F4/{F4EF3B96-DB80-2362-3632-1B5D5DF849CE}.wem"
+     },
+     {
       "Id": "945413631",
       "Language": "SFX",
       "Streaming": "false",
@@ -1267,6 +1311,14 @@
       "CachePath": "C0/{C03C82CC-1B4A-C90C-84CA-43083D1DD693}.wem"
      },
      {
+      "Id": "1040739110",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Sand\\Sand_03.wav",
+      "CachePath": "30/{305B4A69-FB66-16D6-8B58-8ACB1E1EAC26}.wem"
+     },
+     {
       "Id": "1049464813",
       "Language": "SFX",
       "Streaming": "false",
@@ -1335,9 +1387,6 @@
        },
        {
         "Id": "169578347"
-       },
-       {
-        "Id": "268292605"
        },
        {
         "Id": "275453558"
@@ -1436,16 +1485,10 @@
         "Id": "1016437004"
        },
        {
-        "Id": "1024192534"
-       },
-       {
         "Id": "1049464813"
        },
        {
         "Id": "1053483067"
-       },
-       {
-        "Id": "1073420255"
        }
       ],
       "PluginRefs": {
@@ -1626,6 +1669,33 @@
         "SwitchValue": {
          "GroupType": "Switch",
          "GroupId": "2615620554",
+         "Id": "803837735"
+        },
+        "MediaRefs": [
+         {
+          "Id": "21178084"
+         },
+         {
+          "Id": "138582908"
+         },
+         {
+          "Id": "182057280"
+         },
+         {
+          "Id": "249749331"
+         },
+         {
+          "Id": "928206952"
+         },
+         {
+          "Id": "1040739110"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "2615620554",
          "Id": "2185786256"
         },
         "MediaRefs": [
@@ -1719,6 +1789,33 @@
          },
          {
           "Id": "1009471492"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "2615620554",
+         "Id": "803837735"
+        },
+        "MediaRefs": [
+         {
+          "Id": "21178084"
+         },
+         {
+          "Id": "138582908"
+         },
+         {
+          "Id": "182057280"
+         },
+         {
+          "Id": "249749331"
+         },
+         {
+          "Id": "928206952"
+         },
+         {
+          "Id": "1040739110"
          }
         ]
        }
@@ -1826,8 +1923,8 @@
     ],
     "GameParameters": [
      {
-      "Id": "2392476035",
-      "Name": "Velocidad_Jugador"
+      "Id": "1493153371",
+      "Name": "PlayerSpeed"
      },
      {
       "Id": "3124931783",
@@ -1868,6 +1965,10 @@
       "Name": "Footstep_Type",
       "Switches": [
        {
+        "Id": "803837735",
+        "Name": "Sand"
+       },
+       {
         "Id": "2185786256",
         "Name": "Gravel"
        },
@@ -1888,6 +1989,6 @@
     ]
    }
   ],
-  "FileHash": "{E2423395-6358-5800-76F1-90F9F813CBF3}"
+  "FileHash": "{BC6AD153-A5A1-1848-2E7A-209274DC1DE0}"
  }
 }

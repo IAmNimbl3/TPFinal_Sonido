@@ -22,11 +22,9 @@ namespace TP1
         public string AmbientZone { get; private set; } = "Bosque";
         public string surface = "Grass", enclosure = "Exterior";
         public float riverDistance;
+        public float playerSpeed;
         public bool paused;
-        public Vector2 desertFadeX = new Vector2(-35, -60);
         CharacterController controller;
-        GameObject ambience, listener;
-        float ambienceVolume = -1, footSpeed;
         float pitch, vertical;
         Vector3 spawn;
         bool stepsPlaying, initialized;
@@ -67,8 +65,7 @@ namespace TP1
             foreach(var e in new[]{"Play_HurtMoan","Play_Jugador_Cansancio"}) Post(e);
             initialized=true;
         }
-        public void Post(string name) => Post(name,gameObject);
-        void Post(string name,GameObject target) { if(AudioReady && target) { LastPlayingId=AkUnitySoundEngine.PostEvent(name,target); if(LastPlayingId==0 && name.StartsWith("Play_")) { AudioReady=false; BankStatus="Evento no disponible: "+name; Debug.LogError("TP1: evento rechazado: "+name); } } }
+        public void Post(string name) { if(AudioReady) { LastPlayingId=AkUnitySoundEngine.PostEvent(name,gameObject); if(LastPlayingId==0 && name.StartsWith("Play_")) { AudioReady=false; BankStatus="Evento no disponible: "+name; Debug.LogError("TP1: evento rechazado: "+name); } } }
         void SetParameter(string name,float value) { if(AudioReady) rtpc?.Invoke(null,new object[]{name,value}); }
         public void SetHealth(float value) { health=Mathf.Clamp(value,0,100); SetParameter("Health",health); }
         public void Teleport(Vector3 destination)
@@ -76,27 +73,10 @@ namespace TP1
             controller.enabled=false; transform.position=destination; controller.enabled=true; vertical=0;
         }
         public void ResetExplorer() { Teleport(spawn); SetHealth(100); fatigue=0; stamina=100; recoveryWait=0; Exhausted=false; }
-        // Los tres ambientes suenan siempre: el State Recinto de Wwise baja el bosque y el río
-        // (-12 dB con lowpass) y sube la cueva en 2 s, así que Unity no los corta al cruzar.
         void StartAmbience()
         {
-            if(!ambience) {
-                ambience=new GameObject("Ambientes");
-                ambience.transform.SetParent(transform,false);
-                ambience.AddComponent<AkGameObj>();
-            }
-            var ear=FindFirstObjectByType<AkAudioListener>();
-            listener=ear?ear.gameObject:null;
-            foreach(var e in new[]{"Play_Amb_Bosque","Play_Amb_Rio","Play_Amb_Cueva"}) Post(e,ambience);
-        }
-        // El cañón no tiene ambiente propio en Wwise: el bosque se aleja de a poco al entrar.
-        void FadeAmbienceTowardDesert()
-        {
-            if(!ambience || !listener) return;
-            float volume=1-Mathf.SmoothStep(0,1,Mathf.InverseLerp(desertFadeX.x,desertFadeX.y,transform.position.x));
-            if(Mathf.Abs(volume-ambienceVolume)<.005f) return;
-            ambienceVolume=volume;
-            AkUnitySoundEngine.SetGameObjectOutputBusVolume(ambience,listener,volume);
+            if(AmbientZone=="Cueva") Post("Play_Amb_Cueva");
+            else if(AmbientZone=="Bosque") { Post("Play_Amb_Bosque"); Post("Play_Amb_Rio"); }
         }
         void UpdateStamina(bool sprinting, float dt)
         {
@@ -152,6 +132,9 @@ namespace TP1
         void UpdateAudio()
         {
             var p=transform.position;
+            var velocity=controller?controller.velocity:Vector3.zero;
+            playerSpeed=Mathf.MoveTowards(playerSpeed,paused?0:new Vector2(velocity.x,velocity.z).magnitude,20*Time.deltaTime);
+            SetParameter("PlayerSpeed",playerSpeed);
             riverDistance=ForestLayout.RiverDistance(p.x,p.z);
             string nextEnclosure=ForestLayout.InCave(p)?"Cueva":"Exterior";
             if(nextEnclosure!=enclosure)
@@ -161,11 +144,14 @@ namespace TP1
                 Post(enclosure=="Cueva"?"Set_Recinto_Cueva":"Set_Recinto_Exterior");
 
             }
-            AmbientZone=enclosure=="Cueva"?"Cueva":DesertLayout.InDesert(p)?"Desierto":"Bosque";
-            FadeAmbienceTowardDesert();
-            // El pulso de Footsteps_Auto se acorta con Velocidad_Jugador (0.5 s caminando, 0.33 s corriendo).
-            footSpeed=Mathf.MoveTowards(footSpeed,new Vector2(controller.velocity.x,controller.velocity.z).magnitude,12*Time.deltaTime);
-            SetParameter("Velocidad_Jugador",footSpeed);
+            string zone=enclosure=="Cueva"?"Cueva":DesertLayout.InDesert(p)?"Desierto":"Bosque";
+            if(zone!=AmbientZone) {
+                AmbientZone=zone;
+                if(initialized) {
+                    Post("Stop_Amb_Bosque"); Post("Stop_Amb_Rio"); Post("Stop_Amb_Cueva");
+                    StartAmbience();
+                }
+            }
             string nextSurface=ResolveSurface();
             if(nextSurface!=surface || !initialized)
             { surface=nextSurface; if(AudioReady) switches?.Invoke(null,new object[]{"Footstep_Type",surface,gameObject}); }
@@ -183,11 +169,14 @@ namespace TP1
             }
             // The rendered water plane is at 0.625 m. Raised stone stays dry.
             float floor=found?ground.point.y:p.y;
-            if(DesertLayout.InDesert(p)) return "Boots";
+
             if(enclosure=="Cueva"&&floor<1.55f&&Mathf.Pow((p.x-21)/1.5f,2)+Mathf.Pow((p.z-36)/2f,2)<1)return "Water";
             if(ForestLayout.RiverDistance(p.x,p.z)<=.001f && floor<.65f && p.y<.85f)return "Water";
             if(found)for(var t=ground.collider.transform;t!=null;t=t.parent) {
                 if(t.name=="SenderoPiedra"||t.name=="Piso de cueva"||t.name=="ArcoRuina"||t.name=="ColumnaRota"||t.name=="RocaMusgo"||t.name.StartsWith("Vado"))return "Gravel";
+                if(t.name=="Arena del cañón"||t.name=="DunaDesierto")return "Sand";
+                if(t.name=="LajaDesierto"||t.name=="RocasDesierto"||t.name=="MesaArenisca"||t.name=="ArcoDesierto"||t.name=="MuroDesierto"||t.name=="PortalDesierto")return "Gravel";
+                if(t.name=="Terreno"&&p.x < -34)return "Sand";
                 if(t.name=="SueloBosque"||t.name=="Terreno")return "Grass";
             }
             return "Grass";
@@ -195,7 +184,7 @@ namespace TP1
         void UpdateHud()
         {
             if(locationText) locationText.text=DesertLayout.InDesert(transform.position)?"04 / CAÑÓN DEL OCASO":enclosure=="Cueva"?"03 / CUEVA DEL ECO":riverDistance<8?"02 / VADO DEL RÍO":"01 / BOSQUE DE COIHUES";
-            if(statsText) statsText.text=$"VIDA {health:0}    •    STAMINA {stamina:0}%\n"+(Exhausted?"RECUPERANDO ALIENTO":DesertLayout.InDesert(transform.position)?"CAÑÓN DEL OCASO":$"{surface.ToUpperInvariant()}    /    RÍO {riverDistance:0.0} m");
+            if(statsText) statsText.text=$"VIDA {health:0}    •    STAMINA {stamina:0}%\n"+(Exhausted?"RECUPERANDO ALIENTO":DesertLayout.InDesert(transform.position)?$"{surface.ToUpperInvariant()} / {playerSpeed:0.0} m/s":$"{surface.ToUpperInvariant()}    /    RÍO {riverDistance:0.0} m");
             if(healthFill) healthFill.fillAmount=health/100;
             if(staminaFill) {
                 staminaFill.fillAmount=stamina/100;
@@ -209,8 +198,7 @@ namespace TP1
         {
             Cursor.lockState=CursorLockMode.None; Cursor.visible=true;
             if(quitting || !AudioReady || !AkUnitySoundEngine.IsInitialized())return;
-            foreach(var e in new[]{"Stop_Amb_Bosque","Stop_Amb_Rio","Stop_Amb_Cueva"}) Post(e,ambience);
-            foreach(var e in new[]{"Stop_Footsteps","Stop_HurtMoan","Stop_Jugador_Cansancio"}) Post(e);
+            foreach(var e in new[]{"Stop_Footsteps","Stop_Amb_Bosque","Stop_Amb_Rio","Stop_Amb_Cueva","Stop_HurtMoan","Stop_Jugador_Cansancio"}) Post(e);
             AudioReady=false; initialized=false; stepsPlaying=false;
         }
     }

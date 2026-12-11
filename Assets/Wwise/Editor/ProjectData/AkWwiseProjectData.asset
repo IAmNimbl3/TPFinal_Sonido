@@ -303,7 +303,7 @@ MonoBehaviour:
     ParentPath: Master-Mixer Hierarchy\Default Work Unit
     guid: 18dc112d772dec4297054eed3d0e5b4c
     GuidInternal: 
-    m_lastTime: -8584046079357624857
+    m_lastTime: -8584046073788677793
     List:
     - name: Aux_Reverb_Cueva
       guid: d79168eeb470a94fb94765e71679e09e
@@ -410,7 +410,7 @@ MonoBehaviour:
     ParentPath: Events\Default Work Unit
     guid: 9b50be9c78ffbc48b8aa9759ec4c5a1e
     GuidInternal: 
-    m_lastTime: -8584046079464817167
+    m_lastTime: -8584046073788911857
     List:
     - name: Play_Amb_Bosque
       guid: b2205edc4734cd4e84fabb006ee9e1ce
@@ -477,6 +477,40 @@ MonoBehaviour:
         ObjectType: 3
         guid: c082cbc84c717a4d864ef7c847ce25c4
       Path: Events\Default Work Unit\Play_HurtMoan
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Play_Lira_Bosque
+      guid: 1f3eaf885bd5734099b9a229e8b75cfb
+      id: 2934471316
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 9b50be9c78ffbc48b8aa9759ec4c5a1e
+      - ElementName: Play_Lira_Bosque
+        ObjectType: 3
+        guid: 1f3eaf885bd5734099b9a229e8b75cfb
+      Path: Events\Default Work Unit\Play_Lira_Bosque
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Play_Lira_Desierto
+      guid: b739b154417cfe4ea384ecd119695147
+      id: 2030899692
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 9b50be9c78ffbc48b8aa9759ec4c5a1e
+      - ElementName: Play_Lira_Desierto
+        ObjectType: 3
+        guid: b739b154417cfe4ea384ecd119695147
+      Path: Events\Default Work Unit\Play_Lira_Desierto
       maxAttenuation: 0
       maxDuration: -1
       minDuration: -1
@@ -562,6 +596,40 @@ MonoBehaviour:
         ObjectType: 3
         guid: 64ec451e78158b4c8c6e08798f0034fd
       Path: Events\Default Work Unit\Stop_HurtMoan
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Stop_Lira_Bosque
+      guid: f3feedad6f790843970d3e0965ed7cb1
+      id: 2960376370
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 9b50be9c78ffbc48b8aa9759ec4c5a1e
+      - ElementName: Stop_Lira_Bosque
+        ObjectType: 3
+        guid: f3feedad6f790843970d3e0965ed7cb1
+      Path: Events\Default Work Unit\Stop_Lira_Bosque
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Stop_Lira_Desierto
+      guid: 77cd7ee6a369d74c9e4373054582781e
+      id: 2390393418
+      PathAndIcons:
+      - ElementName: Events
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: 9b50be9c78ffbc48b8aa9759ec4c5a1e
+      - ElementName: Stop_Lira_Desierto
+        ObjectType: 3
+        guid: 77cd7ee6a369d74c9e4373054582781e
+      Path: Events\Default Work Unit\Stop_Lira_Desierto
       maxAttenuation: 0
       maxDuration: -1
       minDuration: -1
@@ -709,7 +777,7 @@ MonoBehaviour:
     ParentPath: Game Parameters\Default Work Unit
     guid: fdcc0b21c154bb44a337a5d477c9f5f1
     GuidInternal: 
-    m_lastTime: -8584046079464292771
+    m_lastTime: -8584046073788795950
     List:
     - name: DistanceToRiver
       guid: fe726406835dfc43bd6e5f83b7032159
@@ -725,6 +793,20 @@ MonoBehaviour:
         ObjectType: 13
         guid: fe726406835dfc43bd6e5f83b7032159
       Path: Game Parameters\Default Work Unit\DistanceToRiver
+    - name: Distancia_Bardo
+      guid: 8d64b520ad6f47469b0b28b56b550db1
+      id: 951031700
+      PathAndIcons:
+      - ElementName: Game Parameters
+        ObjectType: 5
+        guid: 00000000000000000000000000000000
+      - ElementName: Default Work Unit
+        ObjectType: 12
+        guid: fdcc0b21c154bb44a337a5d477c9f5f1
+      - ElementName: Distancia_Bardo
+        ObjectType: 13
+        guid: 8d64b520ad6f47469b0b28b56b550db1
+      Path: Game Parameters\Default Work Unit\Distancia_Bardo
     - name: Health
       guid: b6a40e3dd0766c44a576e859866ee4bf
       id: 3677180323

@@ -9,7 +9,7 @@
 	</RootPaths>
 	<DialogueEvents/>
 	<SoundBanks>
-		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{8D8AE824-F576-C874-F333-AD4ECA8B668B}">
+		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{66E5449F-1979-345F-8F32-A5A48302D0F5}">
 			<ShortName>Init</ShortName>
 			<Path>Init.bnk</Path>
 			<Plugins>
@@ -54,6 +54,7 @@
 			<GameParameters>
 				<GameParameter Id="89486527" Name="Musica_Intensidad"/>
 				<GameParameter Id="822163944" Name="SS_Air_RPM"/>
+				<GameParameter Id="951031700" Name="Distancia_Bardo"/>
 				<GameParameter Id="1029930033" Name="SS_Air_Fury"/>
 				<GameParameter Id="1351367891" Name="SS_Air_Fear"/>
 				<GameParameter Id="1493153371" Name="PlayerSpeed"/>
@@ -225,7 +226,7 @@
 				</AcousticTexture>
 			</AcousticTextures>
 		</SoundBank>
-		<SoundBank Id="1918721448" Type="User" Language="SFX" Hash="{EC9B37B2-B7D6-5175-FEFC-F8A8AA29C7C4}">
+		<SoundBank Id="1918721448" Type="User" Language="SFX" Hash="{C6ED5C2A-DF7A-217B-A922-EB85E4FDB21C}">
 			<ShortName>TP1_Unity</ShortName>
 			<Path>TP1_Unity.bnk</Path>
 			<Media>
@@ -240,6 +241,10 @@
 				<File Id="38687184" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 17.wav</ShortName>
 					<CachePath>90/{90A31848-0E5C-60EA-7B37-288C2297EF1C}.wem</CachePath>
+				</File>
+				<File Id="41548691" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Bardos\LIRA_Bosque.wav</ShortName>
+					<CachePath>A2/{A2CD04C8-3CF5-1FBC-5694-083E81E95AC4}.wem</CachePath>
 				</File>
 				<File Id="47448921" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>WINDVege-LR_Taiwan-Wind, Vegetation, Moving Grass, Reed, Birds, Daytime, Taipei, 03.wav</ShortName>
@@ -372,6 +377,10 @@
 				<File Id="346015651" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>SFX\FS_Boots_07.wav</ShortName>
 					<CachePath>47/{4794A9E1-10C2-B63E-6BA2-B2BD79EADDA6}.wem</CachePath>
+				</File>
+				<File Id="355120674" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Bardos\LIRA_Desierto.wav</ShortName>
+					<CachePath>EF/{EF83BFA5-01C0-052A-35DA-D06A40AC3DB7}.wem</CachePath>
 				</File>
 				<File Id="366605693" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>ANMLAmph-LR_Taiwan-Animals, Amphibian, Frogs, Croaking, Vocalization, Village, Taiwan, 10.wav</ShortName>
@@ -833,6 +842,16 @@
 						<AuxBusRef Id="2867456295" Name="Aux_Reverb_Cueva"/>
 					</AuxBusRefs>
 				</Event>
+				<Event Id="2934471316" Name="Play_Lira_Bosque" DurationType="Infinite">
+					<MediaRefs>
+						<MediaRef Id="41548691"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="2030899692" Name="Play_Lira_Desierto" DurationType="Infinite">
+					<MediaRefs>
+						<MediaRef Id="355120674"/>
+					</MediaRefs>
+				</Event>
 				<Event Id="4237703276" Name="Play_Musica" DurationType="Infinite">
 					<SwitchContainers>
 						<SwitchContainer>
@@ -880,6 +899,8 @@
 				<Event Id="2963349357" Name="Stop_Footsteps" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
 				<Event Id="2822004294" Name="Stop_HurtMoan" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
 				<Event Id="3277236340" Name="Stop_Jugador_Cansancio" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="2960376370" Name="Stop_Lira_Bosque" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="2390393418" Name="Stop_Lira_Desierto" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
 				<Event Id="3034517274" Name="Stop_Musica" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
 			</Events>
 			<GameParameters>
@@ -919,5 +940,5 @@
 			</SwitchGroups>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{BCCD9E53-192F-C57D-80BF-6ADDC756C195}</FileHash>
+	<FileHash>{74B9F1BA-4354-BE4A-F374-E83744F53669}</FileHash>
 </SoundBanksInfo>

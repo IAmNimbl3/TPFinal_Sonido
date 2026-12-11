@@ -17,7 +17,7 @@
     "Id": "1355168291",
     "Type": "User",
     "Language": "SFX",
-    "Hash": "{8D8AE824-F576-C874-F333-AD4ECA8B668B}",
+    "Hash": "{66E5449F-1979-345F-8F32-A5A48302D0F5}",
     "ShortName": "Init",
     "Path": "Init.bnk",
     "Plugins": {
@@ -107,6 +107,10 @@
      {
       "Id": "822163944",
       "Name": "SS_Air_RPM"
+     },
+     {
+      "Id": "951031700",
+      "Name": "Distancia_Bardo"
      },
      {
       "Id": "1029930033",
@@ -685,7 +689,7 @@
     "Id": "1918721448",
     "Type": "User",
     "Language": "SFX",
-    "Hash": "{EC9B37B2-B7D6-5175-FEFC-F8A8AA29C7C4}",
+    "Hash": "{C6ED5C2A-DF7A-217B-A922-EB85E4FDB21C}",
     "ShortName": "TP1_Unity",
     "Path": "TP1_Unity.bnk",
     "Media": [
@@ -712,6 +716,14 @@
       "Location": "Memory",
       "ShortName": "ANMLRdnt-LR_Taiwan, Animal, Rodent, Squirrel, Squeaks, Barks, Grunts, Water, Flow, Taipei, 17.wav",
       "CachePath": "90/{90A31848-0E5C-60EA-7B37-288C2297EF1C}.wem"
+     },
+     {
+      "Id": "41548691",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Bardos\\LIRA_Bosque.wav",
+      "CachePath": "A2/{A2CD04C8-3CF5-1FBC-5694-083E81E95AC4}.wem"
      },
      {
       "Id": "47448921",
@@ -976,6 +988,14 @@
       "Location": "Memory",
       "ShortName": "SFX\\FS_Boots_07.wav",
       "CachePath": "47/{4794A9E1-10C2-B63E-6BA2-B2BD79EADDA6}.wem"
+     },
+     {
+      "Id": "355120674",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Bardos\\LIRA_Desierto.wav",
+      "CachePath": "EF/{EF83BFA5-01C0-052A-35DA-D06A40AC3DB7}.wem"
      },
      {
       "Id": "366605693",
@@ -1990,6 +2010,26 @@
       ]
      },
      {
+      "Id": "2934471316",
+      "Name": "Play_Lira_Bosque",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "41548691"
+       }
+      ]
+     },
+     {
+      "Id": "2030899692",
+      "Name": "Play_Lira_Desierto",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "355120674"
+       }
+      ]
+     },
+     {
       "Id": "4237703276",
       "Name": "Play_Musica",
       "DurationType": "Infinite",
@@ -2130,6 +2170,20 @@
       "DurationMax": "0"
      },
      {
+      "Id": "2960376370",
+      "Name": "Stop_Lira_Bosque",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "2390393418",
+      "Name": "Stop_Lira_Desierto",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
       "Id": "3034517274",
       "Name": "Stop_Musica",
       "DurationType": "OneShot",
@@ -2231,6 +2285,6 @@
     ]
    }
   ],
-  "FileHash": "{AE04B326-A7CD-6A98-A7BF-57E4B91EE553}"
+  "FileHash": "{834F88D3-9A00-5606-878C-72D547637FE1}"
  }
 }

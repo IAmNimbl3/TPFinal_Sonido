@@ -8,6 +8,7 @@ namespace TP1
     //    Wwise cambia en el próximo compás, con el pre-entry del destino y la cola del origen.
     //  - RTPC Musica_Intensidad (0-100) sube mientras se explora y baja al quedarse quieto:
     //    los Leads entran y salen sobre la Base.
+    //  - RTPC Distancia_Bardo baja la música al acercarse a un bardo que toca la lira.
     //  - La tecla M la prende y la apaga (Play_Musica / Stop_Musica con fundido de 2.5 s)
     //    y la preferencia queda guardada.
     [RequireComponent(typeof(ForestExplorer))]
@@ -50,6 +51,8 @@ namespace TP1
             float target = explorer.Speed < .2f ? idleIntensity : explorer.IsSprinting ? runIntensity : walkIntensity;
             Intensity = Mathf.MoveTowards(Intensity, target, (target > Intensity ? riseRate : fallRate) * Time.deltaTime);
             AkUnitySoundEngine.SetRTPCValue("Musica_Intensidad", Intensity);
+            // Cerca de un bardo la música se corre (curva en el bus Musica) para que se oiga su lira.
+            AkUnitySoundEngine.SetRTPCValue("Distancia_Bardo", Mathf.Min(60, BardoTocando.NearestDistance(transform.position)));
 
             if (Enabled != playing) Apply();
         }

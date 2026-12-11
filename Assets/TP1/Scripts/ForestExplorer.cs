@@ -23,9 +23,12 @@ namespace TP1
         public string surface = "Grass", enclosure = "Exterior";
         public float riverDistance;
         public bool paused;
+        // Movimiento automático para recorridos de prueba (TP1/Medir salida); vacío = teclado.
+        [NonSerialized] public Vector2 autoMove;
+        [NonSerialized] public bool autoRun;
         public Vector2 desertFadeX = new Vector2(-35, -60);
         CharacterController controller;
-        GameObject ambience, listener;
+        GameObject ambience, wind, listener;
         float ambienceVolume = -1, footSpeed;
         float pitch, vertical;
         Vector3 spawn;
@@ -90,12 +93,21 @@ namespace TP1
             var ear=FindFirstObjectByType<AkAudioListener>();
             listener=ear?ear.gameObject:null;
             foreach(var e in new[]{"Play_Amb_Bosque","Play_Amb_Rio","Play_Amb_Cueva"}) Post(e,ambience);
+            // El viento del cañón va en su propio emisor: al de arriba se le baja el volumen al entrar al desierto.
+            if(!wind) {
+                wind=new GameObject("Viento");
+                wind.transform.SetParent(transform,false);
+                wind.AddComponent<AkGameObj>();
+            }
+            Post("Play_Amb_Desierto",wind);
         }
-        // El cañón no tiene ambiente propio en Wwise: el bosque se aleja de a poco al entrar.
+        // Al entrar al cañón el bosque se aleja y el viento árido crece (RTPC Exposicion_Viento:
+        // en Wwise sube el volumen y abre el lowpass, lejano en la entrada y a pleno adentro).
         void FadeAmbienceTowardDesert()
         {
             if(!ambience || !listener) return;
             float volume=1-Mathf.SmoothStep(0,1,Mathf.InverseLerp(desertFadeX.x,desertFadeX.y,transform.position.x));
+            SetParameter("Exposicion_Viento",(1-volume)*100);
             if(Mathf.Abs(volume-ambienceVolume)<.005f) return;
             ambienceVolume=volume;
             AkUnitySoundEngine.SetGameObjectOutputBusVolume(ambience,listener,volume);
@@ -129,6 +141,7 @@ namespace TP1
             {
                 if(k.wKey.isPressed) input.y++; if(k.sKey.isPressed) input.y--;
                 if(k.dKey.isPressed) input.x++; if(k.aKey.isPressed) input.x--;
+                if(autoMove!=Vector2.zero) input=autoMove;
                 input=Vector2.ClampMagnitude(input,1);
                 if(m!=null && Cursor.lockState==CursorLockMode.Locked)
                 {
@@ -137,7 +150,7 @@ namespace TP1
                     view.localRotation=Quaternion.Euler(pitch,0,0);
                 }
             }
-            bool running=k.leftShiftKey.isPressed && input.sqrMagnitude>0.01f && stamina>0 && !Exhausted && health>=15;
+            bool running=(k.leftShiftKey.isPressed||autoRun) && input.sqrMagnitude>0.01f && stamina>0 && !Exhausted && health>=15;
             float speed=health<15?1.5f:running?5.7f:3.1f;
             if(controller.isGrounded && vertical<0) vertical=-2;
             vertical-=20*Time.deltaTime;
@@ -216,6 +229,7 @@ namespace TP1
             Cursor.lockState=CursorLockMode.None; Cursor.visible=true;
             if(quitting || !AudioReady || !AkUnitySoundEngine.IsInitialized())return;
             foreach(var e in new[]{"Stop_Amb_Bosque","Stop_Amb_Rio","Stop_Amb_Cueva"}) Post(e,ambience);
+            Post("Stop_Amb_Desierto",wind);
             foreach(var e in new[]{"Stop_Footsteps","Stop_HurtMoan","Stop_Jugador_Cansancio"}) Post(e);
             AudioReady=false; initialized=false; stepsPlaying=false;
         }

@@ -9,7 +9,7 @@
 	</RootPaths>
 	<DialogueEvents/>
 	<SoundBanks>
-		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{66E5449F-1979-345F-8F32-A5A48302D0F5}">
+		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{03031CD6-86C8-9031-4BAD-1297810C806E}">
 			<ShortName>Init</ShortName>
 			<Path>Init.bnk</Path>
 			<Plugins>
@@ -53,6 +53,7 @@
 			</AuxBusses>
 			<GameParameters>
 				<GameParameter Id="89486527" Name="Musica_Intensidad"/>
+				<GameParameter Id="702249624" Name="Exposicion_Viento"/>
 				<GameParameter Id="822163944" Name="SS_Air_RPM"/>
 				<GameParameter Id="951031700" Name="Distancia_Bardo"/>
 				<GameParameter Id="1029930033" Name="SS_Air_Fury"/>
@@ -226,7 +227,7 @@
 				</AcousticTexture>
 			</AcousticTextures>
 		</SoundBank>
-		<SoundBank Id="1918721448" Type="User" Language="SFX" Hash="{C6ED5C2A-DF7A-217B-A922-EB85E4FDB21C}">
+		<SoundBank Id="1918721448" Type="User" Language="SFX" Hash="{BEB950E6-736C-5659-40DA-E80F67B22FB5}">
 			<ShortName>TP1_Unity</ShortName>
 			<Path>TP1_Unity.bnk</Path>
 			<Media>
@@ -454,6 +455,10 @@
 					<ShortName>SFX\FS_Boots_01.wav</ShortName>
 					<CachePath>6B/{6B955CC0-C75C-BAEE-432E-12D3DE479440}.wem</CachePath>
 				</File>
+				<File Id="625793045" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Desierto\VIENTO_Desierto_Arena.wav</ShortName>
+					<CachePath>D7/{D7B80EDE-9409-0003-5B5B-21D0FF8E8DFF}.wem</CachePath>
+				</File>
 				<File Id="640250587" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>SFX\FS_Gravel_03.wav</ShortName>
 					<CachePath>2B/{2B86078E-C244-FCF9-CF26-98D2974988BA}.wem</CachePath>
@@ -525,6 +530,10 @@
 				<File Id="839665299" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>SFX\FS_Boots_05.wav</ShortName>
 					<CachePath>51/{516FDA4D-170C-9375-069E-BA95B056137A}.wem</CachePath>
+				</File>
+				<File Id="875486955" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Desierto\VIENTO_Desierto_Base.wav</ShortName>
+					<CachePath>5D/{5D6B8FEA-32E5-777D-65D5-DA852169C4DF}.wem</CachePath>
 				</File>
 				<File Id="877908892" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Music\Cueva\MUS_Cueva_A_Base.wav</ShortName>
@@ -703,6 +712,12 @@
 					<AuxBusRefs>
 						<AuxBusRef Id="2867456295" Name="Aux_Reverb_Cueva"/>
 					</AuxBusRefs>
+				</Event>
+				<Event Id="2555582342" Name="Play_Amb_Desierto" DurationType="Infinite">
+					<MediaRefs>
+						<MediaRef Id="625793045"/>
+						<MediaRef Id="875486955"/>
+					</MediaRefs>
 				</Event>
 				<Event Id="1666527425" Name="Play_Amb_Rio" DurationType="OneShot" DurationMin="69.267685" DurationMax="69.267685">
 					<MediaRefs>
@@ -895,6 +910,7 @@
 				</Event>
 				<Event Id="3051728824" Name="Stop_Amb_Bosque" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
 				<Event Id="2739742427" Name="Stop_Amb_Cueva" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="2548405040" Name="Stop_Amb_Desierto" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
 				<Event Id="1133667763" Name="Stop_Amb_Rio" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
 				<Event Id="2963349357" Name="Stop_Footsteps" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
 				<Event Id="2822004294" Name="Stop_HurtMoan" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
@@ -905,6 +921,8 @@
 			</Events>
 			<GameParameters>
 				<GameParameter Id="89486527" Name="Musica_Intensidad"/>
+				<GameParameter Id="702249624" Name="Exposicion_Viento"/>
+				<GameParameter Id="951031700" Name="Distancia_Bardo"/>
 				<GameParameter Id="1493153371" Name="PlayerSpeed"/>
 				<GameParameter Id="3124931783" Name="Cansancio_Jugador"/>
 				<GameParameter Id="3677180323" Name="Health"/>
@@ -940,5 +958,5 @@
 			</SwitchGroups>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{74B9F1BA-4354-BE4A-F374-E83744F53669}</FileHash>
+	<FileHash>{5FAE1EC1-C6AF-AD32-E30F-53AE4D0DC58C}</FileHash>
 </SoundBanksInfo>

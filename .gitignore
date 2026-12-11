@@ -43,3 +43,6 @@ crashlytics-build.properties
 
 # Keep Assets (including .meta), Packages and ProjectSettings tracked.
 # Wwise runtime libraries and StreamingAssets soundbanks are required.
+
+# Capturas de la salida de Wwise (TP1/Medir salida)
+/MedicionSalida/
